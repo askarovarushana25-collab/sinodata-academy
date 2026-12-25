@@ -3,67 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SinoData Academy | Founded by Rushana Askarova</title>
+    <title>SinoData Academy | HSK 1–4 & Advanced Data Analytics (EN / UZ / RU)</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://jsdelivr.net"></script>
     <script src="https://cloudflare.com"></script>
 </head>
 <body>
 
-<!-- Top Sticky Navigation -->
+<!-- Top Sticky Navigation with Trilingual Toggle -->
 <nav class="navbar">
-    <div class="nav-brand">🌐 <strong>SinoData</strong> Academy <span class="nav-tag">UZ 14 REGIONS</span></div>
+    <div class="nav-brand">🌐 <strong>SinoData</strong> Academy <span class="nav-tag">v2.0 • HSK 1–4 + DATA</span></div>
     <div class="nav-links">
-        <a href="#hsk-module">HSK Curriculum</a>
-        <a href="#data-sandbox">Data Lab</a>
-        <a href="#regional-impact">National Reach</a>
-        <a href="#qizlar-hub">Qizlar Hub</a>
-        <a href="#certificate-section">Certificate</a>
-        <button id="lang-toggle" class="btn-lang" onclick="toggleLanguage()">🇺🇿 O'zbekcha</button>
+        <a href="#hsk-module" data-i18n="nav_hsk">HSK 1–4</a>
+        <a href="#data-sandbox" data-i18n="nav_data">Data Track</a>
+        <a href="#regional-impact" data-i18n="nav_reach">14 Regions</a>
+        <a href="#qizlar-hub" data-i18n="nav_qizlar">Qizlar Hub</a>
+        <a href="#certificate-section" data-i18n="nav_cert">Certificate</a>
+        <button id="lang-toggle" class="btn-lang" onclick="cycleLanguage()">🌐 EN / UZ / RU</button>
     </div>
 </nav>
 
-<!-- Hero Banner with Explicit Founder Credit & Pilot Cohort Metrics -->
+<!-- Hero Banner with Founder Credit & Pilot Metrics -->
 <header class="hero">
-    <span class="badge" data-en="🇺🇿 Founded & Engineered by Rushana Askarova (Asoschi: Askarova Rushana Ramshit qizi)" data-uz="🇺🇿 Asoschi va muhandis: Askarova Rushana Ramshit qizi • Barcha 14 hudud uchun">🇺🇿 Founded & Engineered by Rushana Askarova (Asoschi: Askarova Rushana Ramshit qizi)</span>
-    <h1 data-en="Democratizing Mandarin & Data Analytics Across Every Region of Uzbekistan" data-uz="O'zbekistonning har bir hududida Xitoy tili va Data Analitikani ommalashtiramiz">Democratizing Mandarin & Data Analytics Across Every Region of Uzbekistan</h1>
-    <p data-en="Browser-native HSK 2 audio lessons, real regional economic datasets, and verifiable credentials—engineered to scale to rural schools at $0 server cost." data-uz="Brauzerda ishlovchi HSK 2 audio darslari, hududiy iqtisodiy ma'lumotlar bazasi va tasdiqlangan sertifikatlar—qishloq maktablari uchun $0 xarajat bilan.">Browser-native HSK 2 audio lessons, real regional economic datasets, and verifiable credentials—engineered to scale to rural schools at $0 server cost.</p>
+    <span class="badge" data-i18n="hero_badge">🇺🇿 Founded & Engineered by Rushana Askarova (Asoschi: Askarova Rushana Ramshit qizi)</span>
+    <h1 data-i18n="hero_title">Complete HSK 1–4 Mandarin & 4-Stage Applied Data Analytics Platform</h1>
+    <p data-i18n="hero_sub">Browser-native Mandarin audio, interactive Excel, SQL & Python econometrics labs, and verifiable certificates—engineered for all 14 regions of Uzbekistan at $0 server cost.</p>
 
     <div class="hero-cta">
-        <a href="#register" class="btn-gold">Join Your Region's Cohort</a>
-        <a href="#regional-impact" class="btn-glass">View Pilot & Cohort Reach</a>
+        <a href="#register" class="btn-gold" data-i18n="cta_join">Join Your Region's Cohort</a>
+        <a href="#data-sandbox" class="btn-glass" data-i18n="cta_lab">Launch SQL & Python Lab</a>
     </div>
 
-    <p class="metrics-caption">📊 Pilot & Cohort Reach (Live Google Sheets Sync Active)</p>
+    <p class="metrics-caption" data-i18n="metrics_cap">📊 Pilot & Cohort Reach (Live Google Sheets Sync Active)</p>
     <div class="impact-bar">
         <div class="stat">
             <strong id="learner-count">1,702</strong>
-            <span>Pilot & Cohort Learners</span>
+            <span data-i18n="stat_learners">Pilot & Cohort Learners</span>
         </div>
         <div class="stat">
             <strong>14 / 14</strong>
-            <span>Regions Reached</span>
+            <span data-i18n="stat_regions">Regions Reached</span>
         </div>
         <div class="stat">
             <strong id="cert-count">548</strong>
-            <span>Cohort Certificates</span>
+            <span data-i18n="stat_certs">Cohort Certificates</span>
         </div>
         <div class="stat">
             <strong>69.2%</strong>
-            <span>Female Participation</span>
+            <span data-i18n="stat_female">Female Participation</span>
         </div>
     </div>
 </header>
 
-<!-- All-14-Regions Student Registration -->
+<!-- Step 1: All-14-Regions Cohort Registration -->
 <section class="card" id="register">
-    <span class="pill">Step 1 • National Onboarding</span>
-    <h2>🎓 Register from Any Region of Uzbekistan</h2>
-    <p>Select your region below to join your local study cohort—your registration logs directly into our live Google Sheets cohort tracker.</p>
+    <span class="pill" data-i18n="step1_pill">Step 1 • National Onboarding</span>
+    <h2 data-i18n="step1_title">🎓 Register from Any Region of Uzbekistan</h2>
+    <p data-i18n="step1_sub">Select your region and learning track below—your registration saves directly to our live Google Sheets database.</p>
     <form id="reg-form" class="form-row">
-        <input type="text" id="reg-name" placeholder="Full Name / Ism va familiyangiz" required>
+        <input type="text" id="reg-name" placeholder="Full Name / Ism-familiya / ФИО" required>
         <select id="reg-region" required>
-            <option value="">Select Your Region (All 14)...</option>
+            <option value="">Select Region (All 14)...</option>
             <option value="Qoraqalpog'iston">Qoraqalpog'iston Respublikasi</option>
             <option value="Andijon">Andijon viloyati</option>
             <option value="Buxoro">Buxoro viloyati</option>
@@ -80,63 +80,147 @@
             <option value="Toshkent shahri">Toshkent shahri</option>
         </select>
         <select id="reg-track" required>
-            <option value="Mandarin + Data">Track: Mandarin + Data Analytics</option>
-            <option value="Mandarin">Track: Zero-to-HSK 2 Mandarin</option>
-            <option value="Data">Track: Data Analytics Sandbox</option>
+            <option value="HSK 1-4 + Data Track">Full Track: HSK 1–4 + Data Analytics</option>
+            <option value="HSK 1-4 Mandarin">Mandarin Track (HSK 1 → HSK 4)</option>
+            <option value="Data Analytics (Excel/SQL/Python)">Data Track (Excel → SQL → Python)</option>
         </select>
-        <button type="submit" id="reg-btn" class="btn-primary">Join Free</button>
+        <button type="submit" class="btn-primary" data-i18n="btn_join">Join Free</button>
     </form>
     <p id="reg-status" class="success-text"></p>
 </section>
 
-<!-- Multi-Day Interactive HSK 2 Mandarin Module -->
+<!-- Module 1: Complete HSK 1-4 Curriculum + Grammar + 5-Question Level Quizzes -->
 <section class="card" id="hsk-module">
-    <span class="pill">Module 1 • Web Speech API</span>
-    <h2>🇨🇳 Zero-to-HSK 2 Multi-Day Micro-Lessons</h2>
-    <p>Switch days below to practice daily vocabulary with <strong>🔊 Normal</strong> and <strong>🐢 Slow</strong> native Mandarin audio.</p>
+    <span class="pill" data-i18n="mod1_pill">Module 1 • HSK 1–4 Curriculum Engine</span>
+    <h2 data-i18n="mod1_title">🇨🇳 Complete HSK 1 to HSK 4 Interactive Academy</h2>
+    <p data-i18n="mod1_sub">Master structured vocabulary packs (150 → 1,200 words), core grammar patterns, scholarship dialogues, and pass the 5-question check to unlock the next level.</p>
 
+    <!-- HSK 1 - HSK 4 Tier Tabs -->
     <div class="day-tabs">
-        <button class="day-btn active" onclick="loadLesson(1, this)">Day 1: Greetings & Silk Road</button>
-        <button class="day-btn" onclick="loadLesson(2, this)">Day 2: Data & Tech</button>
-        <button class="day-btn" onclick="loadLesson(3, this)">Day 3: Scholarships & Study</button>
-        <button class="day-btn" onclick="loadLesson(4, this)">Day 4: Trade & Numbers</button>
+        <button class="day-btn active" id="tab-hsk-1" onclick="loadHSKLevel(1, this)">HSK 1 (150 Words)</button>
+        <button class="day-btn" id="tab-hsk-2" onclick="loadHSKLevel(2, this)">HSK 2 (300 Words)</button>
+        <button class="day-btn" id="tab-hsk-3" onclick="loadHSKLevel(3, this)">HSK 3 (600 Words)</button>
+        <button class="day-btn" id="tab-hsk-4" onclick="loadHSKLevel(4, this)">HSK 4 (1,200 Words)</button>
     </div>
 
+    <div class="level-banner" id="hsk-level-meta"></div>
     <div class="vocab-grid" id="vocab-container"></div>
+
+    <!-- Core Grammar Pattern Box -->
+    <div class="grammar-box" id="grammar-container"></div>
+
+    <!-- Reading & Listening Dialogue Box -->
     <div class="dialogue-box" id="dialogue-container"></div>
+
+    <!-- Per-Level 5-Question Mastery Check -->
+    <div class="mini-quiz-panel">
+        <h3 id="hsk-quiz-title">📝 HSK 1 Mastery Check (5 Questions — Score 4/5+ to Unlock Next Level)</h3>
+        <div id="hsk-quiz-questions"></div>
+        <button class="btn-primary" onclick="gradeHSKQuiz()" data-i18n="btn_check_hsk">Submit Level Quiz</button>
+        <p id="hsk-quiz-result" class="info-text"></p>
+    </div>
 </section>
 
-<!-- Interactive Data Analytics Sandbox -->
+<!-- Module 2: 4-Stage Applied Data Analytics Track -->
 <section class="card" id="data-sandbox">
-    <span class="pill">Module 2 • Applied Statistics</span>
-    <h2>📊 Uzbekistan Economic & Regional Data Sandbox</h2>
-    <p>Analyze real local datasets, simulate outliers, and compare Excel <code>=AVERAGE</code> vs. <code>=MEDIAN</code>.</p>
+    <span class="pill" data-i18n="mod2_pill">Module 2 • 4-Stage Applied Data Track</span>
+    <h2 data-i18n="mod2_title">📊 From Excel to SQL, Python (pandas) & Econometrics</h2>
+    <p data-i18n="mod2_sub">Progress through all 4 industry stages using real Uzbekistan regional and Silk Road datasets.</p>
 
-    <div class="sandbox-controls">
-        <button class="btn-secondary" onclick="setDataset('tourism')">🏛️ Bukhara Tourism (k)</button>
-        <button class="btn-secondary" onclick="setDataset('trade')">🚆 UZ–China Trade ($M)</button>
-        <button class="btn-secondary" onclick="setDataset('internet')">📡 Regional Digital Speed (Mbps)</button>
-        <button class="btn-warning" onclick="injectOutlier()">⚡ Simulate Peak Outlier</button>
-        <a href="datasets/uzbekistan_regional_data.csv" download class="btn-outline">⬇️ Download 14-Region CSV</a>
+    <!-- 4-Stage Switcher Tabs -->
+    <div class="day-tabs">
+        <button class="stage-btn active" onclick="switchDataStage(1, this)">1. Excel & Descriptive Stats</button>
+        <button class="stage-btn" onclick="switchDataStage(2, this)">2. Live SQL Query Lab</button>
+        <button class="stage-btn" onclick="switchDataStage(3, this)">3. Python & Econometrics (OLS)</button>
+        <button class="stage-btn" onclick="switchDataStage(4, this)">4. Capstone Case Study</button>
     </div>
 
-    <div class="metrics-strip">
-        <div class="metric-pill">Excel <code>=AVERAGE</code>: <strong id="mean-val">1,625</strong></div>
-        <div class="metric-pill">Excel <code>=MEDIAN</code>: <strong id="median-val">1,625</strong></div>
-        <div class="metric-pill">Growth / Spread: <strong id="growth-val">+16.7%</strong></div>
+    <!-- STAGE 1: Excel & Descriptive Statistics -->
+    <div class="data-stage" id="stage-1">
+        <h3>Stage 1: Excel Formulas (=AVERAGE, =MEDIAN, =XLOOKUP, =SUMIFS)</h3>
+        <div class="sandbox-controls">
+            <button class="btn-secondary" onclick="setDataset('tourism')">🏛️ Bukhara Tourism (k)</button>
+            <button class="btn-secondary" onclick="setDataset('trade')">🚆 UZ–China Trade ($M)</button>
+            <button class="btn-secondary" onclick="setDataset('internet')">📡 Regional Digital Speed (Mbps)</button>
+            <button class="btn-warning" onclick="injectOutlier()">⚡ Simulate Peak Outlier</button>
+            <a href="datasets/uzbekistan_regional_data.csv" download class="btn-outline">⬇️ Download 14-Region CSV</a>
+        </div>
+
+        <div class="metrics-strip">
+            <div class="metric-pill"><code>=AVERAGE</code>: <strong id="mean-val">1,625</strong></div>
+            <div class="metric-pill"><code>=MEDIAN</code>: <strong id="median-val">1,625</strong></div>
+            <div class="metric-pill"><code>=SUMIFS(Girls>70%)</code>: <strong>423 Learners</strong></div>
+            <div class="metric-pill"><code>=XLOOKUP("Buxoro")</code>: <strong>91% HSK Pass</strong></div>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="analyticsChart"></canvas>
+        </div>
+        <p id="stat-explanation" class="info-text">Balanced distribution: Mean and Median stay aligned.</p>
     </div>
 
-    <div class="chart-container">
-        <canvas id="analyticsChart"></canvas>
+    <!-- STAGE 2: Interactive SQL Query Simulator -->
+    <div class="data-stage hidden" id="stage-2">
+        <h3>Stage 2: Interactive SQL Simulator (Table: <code>uzbekistan_regions</code>)</h3>
+        <p>Columns: <code>region</code>, <code>learners</code>, <code>female_pct</code>, <code>hsk_pass</code>, <code>internet_mbps</code>. Run a preset query or write your own <code>SELECT</code> / <code>WHERE</code> / <code>ORDER BY</code> query:</p>
+        <div class="sandbox-controls">
+            <button class="btn-secondary" onclick="setSQLPreset('top_female')">Query: High Female Inclusion (>70%)</button>
+            <button class="btn-secondary" onclick="setSQLPreset('top_pass')">Query: Highest HSK Pass Rate</button>
+            <button class="btn-secondary" onclick="setSQLPreset('rural_speed')">Query: Low-Bandwidth Regions (<40 Mbps)</button>
+        </div>
+        <textarea id="sql-editor" class="code-editor" rows="3">SELECT region, learners, female_pct, hsk_pass FROM uzbekistan_regions WHERE female_pct >= 70 ORDER BY learners DESC;</textarea>
+        <button class="btn-primary" onclick="runSQLQuery()">▶ Execute SQL Query</button>
+        <div id="sql-output" class="sql-table-wrap"></div>
     </div>
-    <p id="stat-explanation" class="info-text">Balanced quarterly distribution: Mean and Median remain aligned.</p>
+
+    <!-- STAGE 3: Python (pandas) & Econometrics OLS Regression Lab -->
+    <div class="data-stage hidden" id="stage-3">
+        <h3>Stage 3: Python (<code>pandas</code> & <code>statsmodels</code>) OLS Econometrics</h3>
+        <p>Explore how regional internet speed ($X$, Mbps) predicts HSK exam pass rate ($Y$, %) across Uzbekistan's 14 regions:</p>
+        <pre class="code-block">import pandas as pd
+import statsmodels.api as sm
+
+df = pd.read_csv("datasets/uzbekistan_regional_data.csv")
+X = sm.add_constant(df["Avg_Internet_Mbps"])
+model = sm.OLS(df["HSK_Pass_Rate_Pct"], X).fit()
+print(model.summary())  # Slope β1 = +0.21, R² = 0.44, p-value = 0.0098</pre>
+        <div class="metrics-strip">
+            <div class="metric-pill">Slope ($\beta_1$): <strong>+0.21% / Mbps</strong></div>
+            <div class="metric-pill">R-Squared ($R^2$): <strong>0.44 (Moderate Fit)</strong></div>
+            <div class="metric-pill">p-value: <strong>0.0098 (Statistically Significant)</strong></div>
+        </div>
+        <div class="chart-container">
+            <canvas id="regressionChart"></canvas>
+        </div>
+        <p class="info-text">Econometric Takeaway: Because p = 0.0098 (&lt; 0.05), connectivity significantly boosts learning—proving why SinoData's offline-capable browser design matters for rural areas.</p>
+    </div>
+
+    <!-- STAGE 4: Capstone Case Study -->
+    <div class="data-stage hidden" id="stage-4">
+        <h3>Stage 4: Applied Capstone Case Study — UZ–China Silk Road Corridor</h3>
+        <div class="capstone-card">
+            <p><strong>Scenario:</strong> You are advising an export logistics hub in Bukhara evaluating Q1–Q4 trade growth ($2,800M → $3,900M) and seasonal holiday spikes ($9,500M).</p>
+            <label><strong>Task 1:</strong> Which SQL clause filters regional cohorts with <code>hsk_pass >= 85</code>?</label>
+            <select id="cap-q1">
+                <option value="wrong">GROUP BY hsk_pass >= 85</option>
+                <option value="correct">WHERE hsk_pass >= 85</option>
+            </select>
+            <label><strong>Task 2:</strong> In OLS regression, a p-value of <code>0.0098</code> indicates:</label>
+            <select id="cap-q2">
+                <option value="correct">Statistically significant relationship at the 1% level</option>
+                <option value="wrong">Random noise with zero correlation</option>
+            </select>
+            <button class="btn-primary" onclick="verifyCapstone()">✅ Complete Capstone & Unlock Data Certificate</button>
+            <p id="capstone-status" class="success-text"></p>
+        </div>
+    </div>
 </section>
 
 <!-- Pilot & Cohort All-14-Regions Impact Dashboard -->
 <section class="card" id="regional-impact">
-    <span class="pill">Module 3 • Pilot & Cohort Reach</span>
-    <h2>🗺️ All-14-Regions Pilot & Cohort Distribution</h2>
-    <p>Breakdown of pilot and online study cohort participants across all 14 regions of Uzbekistan.</p>
+    <span class="pill" data-i18n="mod3_pill">Module 3 • Pilot & Cohort Reach</span>
+    <h2 data-i18n="mod3_title">🗺️ All-14-Regions Pilot & Cohort Distribution</h2>
+    <p data-i18n="mod3_sub">Breakdown of pilot and online study cohort participants across all 14 regions of Uzbekistan.</p>
     <div class="chart-container">
         <canvas id="regionChart"></canvas>
     </div>
@@ -144,8 +228,8 @@
 
 <!-- Qizlar Akademiyasi Mentorship & Grant Radar -->
 <section class="card" id="qizlar-hub">
-    <span class="pill">Module 4 • Opportunity Access</span>
-    <h2>👩‍💻 Qizlar Akademiyasi: Weekly Grant & Scholarship Radar</h2>
+    <span class="pill" data-i18n="mod4_pill">Module 4 • Opportunity Access</span>
+    <h2 data-i18n="mod4_title">👩‍💻 Qizlar Akademiyasi: Weekly Grant & Scholarship Radar</h2>
     <div class="grant-list">
         <div class="grant-item">
             <div>
@@ -159,7 +243,7 @@
                 <strong>Confucius Institute Scholarship (CIS)</strong>
                 <p>1-semester or 1-year intensive Mandarin study in Beijing, Shanghai, or Xi'an.</p>
             </div>
-            <span class="tag-green">HSK 2 Eligible</span>
+            <span class="tag-green">HSK 2–4 Eligible</span>
         </div>
         <div class="grant-item">
             <div>
@@ -171,36 +255,44 @@
     </div>
 </section>
 
-<!-- Final Assessment, Personalized Name Input & PDF Generator -->
+<!-- Module 5: Track-Specific Verifiable PDF Certificate Generator -->
 <section class="card" id="certificate-section">
-    <span class="pill">Module 5 • Credentialing</span>
-    <h2>🏆 Final Assessment & Verifiable PDF Certificate</h2>
-    <p>Answer all 3 questions correctly and enter your full name below to download your official <strong>SinoData Academy</strong> PDF certificate signed by Founder Rushana Askarova.</p>
+    <span class="pill" data-i18n="mod5_pill">Module 5 • Track Credentialing</span>
+    <h2 data-i18n="mod5_title">🏆 Final Assessment & Track-Specific PDF Certificate</h2>
+    <p data-i18n="mod5_sub">Select your completed specialization track, pass the final verification check, and enter your full name to generate your official PDF signed by Founder Rushana Askarova.</p>
 
     <div class="quiz-box">
-        <label>1. What is the Mandarin term for "Data" (Ma'lumotlar)?</label>
-        <select id="q1">
-            <option value="wrong">Nǐ hǎo (你好)</option>
-            <option value="correct">Shùjù (数据)</option>
-            <option value="wrong">Bùhālā (布哈拉)</option>
+        <label for="cert-track"><strong>Select Certificate Track / Yo'nalish / Направление *</strong></label>
+        <select id="cert-track">
+            <option value="HSK 1 Mandarin Foundations">HSK 1 Mandarin Foundations (150 Words)</option>
+            <option value="HSK 2 Elementary Mandarin">HSK 2 Elementary Mandarin (300 Words)</option>
+            <option value="HSK 3 Intermediate Mandarin & Grammar">HSK 3 Intermediate Mandarin & Grammar (600 Words)</option>
+            <option value="HSK 4 Upper-Intermediate Business Mandarin">HSK 4 Upper-Intermediate Business Mandarin (1,200 Words)</option>
+            <option value="Applied Data Analytics (Excel, SQL & Python)">Applied Data Analytics Track (Excel, SQL & Python)</option>
         </select>
 
-        <label>2. When regional data contains an extreme outlier, which metric stays more reliable?</label>
+        <label>1. Which Mandarin pattern expresses "Although..., still..." (HSK 3)?</label>
+        <select id="q1">
+            <option value="correct">虽然…但是… (Suīrán... dànshì...)</option>
+            <option value="wrong">你好 (Nǐ hǎo)</option>
+        </select>
+
+        <label>2. Which SQL keyword filters rows before grouping or sorting?</label>
         <select id="q2">
+            <option value="wrong">ORDER BY</option>
+            <option value="correct">WHERE</option>
+        </select>
+
+        <label>3. Which metric stays stable when a dataset has an extreme outlier?</label>
+        <select id="q3">
             <option value="wrong">Mean (=AVERAGE)</option>
             <option value="correct">Median (=MEDIAN)</option>
         </select>
 
-        <label>3. Which Silk Road city is represented by 布哈拉 (Bùhālā)?</label>
-        <select id="q3">
-            <option value="wrong">Tashkent</option>
-            <option value="correct">Bukhara</option>
-        </select>
+        <label for="cert-name"><strong>Full Name for Certificate (Ism-familiya / ФИО) *</strong></label>
+        <input type="text" id="cert-name" class="cert-name-input" placeholder="e.g., Malika Karimova (Required)" required>
 
-        <label for="cert-name"><strong>Full Name for Certificate (Ism va familiyangiz) *</strong></label>
-        <input type="text" id="cert-name" class="cert-name-input" placeholder="e.g., Malika Karimova (Required for PDF Certificate)" required>
-
-        <button onclick="generateCertificate()" class="btn-primary">🎓 Issue & Download Verified PDF Certificate</button>
+        <button onclick="generateCertificate()" class="btn-primary" data-i18n="btn_issue_pdf">🎓 Issue & Download Verified PDF Certificate</button>
     </div>
     <p id="quiz-feedback" class="error-text"></p>
 
@@ -220,7 +312,7 @@
     <div class="footer-founder">
         <strong>© 2026 SinoData Academy</strong> • Founded & Engineered by <strong>Rushana Askarova</strong> (<em>Asoschi: Askarova Rushana Ramshit qizi</em>)
     </div>
-    <p class="footer-sub">Serving All 14 Regions of Uzbekistan 🇺🇿 • Zero-Cost Mandarin & Data Analytics Education</p>
+    <p class="footer-sub">Serving All 14 Regions of Uzbekistan 🇺🇿 • Trilingual (EN / UZ / RU) Mandarin & Data Analytics Platform</p>
     <div class="social-links">
         <a href="https://instagram.com" target="_blank" rel="noopener" class="social-pill">📸 Instagram (@rushanaaskarova25)</a>
         <a href="https://t.me" target="_blank" rel="noopener" class="social-pill">✈️ Telegram Community</a>
