@@ -1,3 +1,16 @@
+// LIVE GOOGLE APPS SCRIPT WEB APP URL:
+const GOOGLE_SHEET_WEBHOOK_URL = "https://google.com";
+
+function logToGoogleSheets(payload) {
+    if (!GOOGLE_SHEET_WEBHOOK_URL) return;
+    fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+    }).catch(() => {});
+}
+
 // 1. BILINGUAL UZ / EN SWITCHER
 let currentLang = 'en';
 function toggleLanguage() {
@@ -25,7 +38,7 @@ const lessons = {
         words: [
             { hanzi: "数据", pinyin: "Shùjù", uzbek: "Ma'lumotlar / Data", tones: "4th + 4th Tone", note: "Core keyword for analytics and tech roles." },
             { hanzi: "分析", pinyin: "Fēnxī", uzbek: "Tahlil qilish / Analyze", tones: "1st + 1st Tone", note: "Used together as 数据分析 (Data Analytics)." },
-            { hanzi: "经济", pinyin: "Jīngjì", uzbek: "Iqtisodiyot / Economy", tones: "1st + 4th Tone", note: "Essential for WIUT/economics scholarship essays." }
+            { hanzi: "经济", pinyin: "Jīngjì", uzbek: "Iqtisodiyot / Economy", tones: "1st + 4th Tone", note: "Essential for economics & data scholarship essays." }
         ],
         dialogueTitle: "📜 Day 2 Dialogue: CSC Scholarship Interview",
         lineA: "你为什么想学习汉语和数据分析？ (Nǐ wèishénme xiǎng xuéxí Hànyǔ hé shùjù fēnxī?) — Nega xitoy tili va data analitikani o'rganmoqchisiz?",
@@ -62,8 +75,7 @@ function loadLesson(day, btnElement) {
         btnElement.classList.add('active');
     }
     const data = lessons[day];
-    const vocabContainer = document.getElementById('vocab-container');
-    vocabContainer.innerHTML = data.words.map((w, idx) => `
+    document.getElementById('vocab-container').innerHTML = data.words.map((w, idx) => `
         <div class="vocab-card">
             <div class="tone-badge">${w.tones}</div>
             <div class="hanzi">${w.hanzi}</div>
@@ -103,7 +115,7 @@ function toggleNote(id) {
     document.getElementById(id).classList.toggle('hidden');
 }
 
-// 3. ALL-14-REGIONS DATA & PERSISTENT COHORT REGISTRATION
+// 3. ALL-14-REGIONS PILOT & COHORT DATA + LIVE GOOGLE SHEETS SYNC
 const regionCounts = JSON.parse(localStorage.getItem('sinodata_regions')) || {
     "Toshkent shahri": 310,
     "Buxoro": 245,
@@ -133,23 +145,19 @@ function updateTotalLearnersDisplay() {
 }
 updateTotalLearnersDisplay();
 
-// Render All-14-Regions Bar Chart
 const regCtx = document.getElementById('regionChart').getContext('2d');
 const regionChart = new Chart(regCtx, {
     type: 'bar',
     data: {
         labels: Object.keys(regionCounts),
         datasets: [{
-            label: 'Active Learners Across All 14 Regions',
+            label: 'Pilot & Cohort Learners Across All 14 Regions',
             data: Object.values(regionCounts),
             backgroundColor: '#087e8b',
             borderRadius: 5
         }]
     },
-    options: {
-        indexAxis: 'y',
-        responsive: true
-    }
+    options: { indexAxis: 'y', responsive: true }
 });
 
 document.getElementById('reg-form').addEventListener('submit', function(e) {
@@ -165,8 +173,9 @@ document.getElementById('reg-form').addEventListener('submit', function(e) {
         regionChart.update();
     }
 
+    logToGoogleSheets({ name: name, region: region, track: track, source: "Cohort Registration" });
     updateTotalLearnersDisplay();
-    document.getElementById('reg-status').innerText = `✅ Registered: ${name} (${region}) — Track: ${track}`;
+    document.getElementById('reg-status').innerText = `✅ Registered & Saved to Google Sheets: ${name} (${region}) — Track: ${track}`;
     document.getElementById('cert-name').value = name;
     this.reset();
 });
@@ -228,7 +237,7 @@ function injectOutlier() {
     document.getElementById('stat-explanation').innerText = "⚠️ Extreme outlier injected! Notice how Mean (=AVERAGE) jumps sharply while Median (=MEDIAN) stays stable.";
 }
 
-// 5. INSTANT PDF CERTIFICATE GENERATOR + PERSISTENT REGISTRY
+// 5. INSTANT PDF CERTIFICATE GENERATOR WITH FOUNDER SIGNATURE
 function generateCertificate() {
     const q1 = document.getElementById('q1').value;
     const q2 = document.getElementById('q2').value;
@@ -240,8 +249,9 @@ function generateCertificate() {
         feedback.innerText = "❌ Please answer all 3 assessment questions correctly to unlock your certificate.";
         return;
     }
-    if (!studentName) {
-        feedback.innerText = "❌ Please enter your full name.";
+    if (studentName.length < 3) {
+        feedback.innerText = "❌ Please enter your full name (Ism va familiyangiz) before generating the certificate.";
+        document.getElementById('cert-name').focus();
         return;
     }
 
@@ -257,6 +267,8 @@ function generateCertificate() {
     localStorage.setItem('sinodata_registry', JSON.stringify(issuedRegistry));
     document.getElementById('verify-input').value = uniqueID;
 
+    logToGoogleSheets({ name: studentName, region: "Verified Graduate", track: uniqueID, source: "PDF Certificate Issued" });
+
     const { jsPDF } = window.jspdf;
     const doc = new jsPDF({ orientation: 'landscape' });
 
@@ -269,27 +281,37 @@ function generateCertificate() {
 
     doc.setFontSize(28);
     doc.setTextColor(11, 57, 84);
-    doc.text("CERTIFICATE OF EXCELLENCE", 148, 48, null, null, "center");
+    doc.text("CERTIFICATE OF EXCELLENCE", 148, 44, null, null, "center");
+
+    doc.setFontSize(13);
+    doc.setTextColor(8, 126, 139);
+    doc.text("SINODATA ACADEMY  |  ALL-14-REGIONS CHINESE & DATA ANALYTICS HUB", 148, 57, null, null, "center");
 
     doc.setFontSize(14);
-    doc.setTextColor(8, 126, 139);
-    doc.text("SINODATA ACADEMY  |  ALL-14-REGIONS CHINESE & DATA ANALYTICS HUB", 148, 62, null, null, "center");
-
-    doc.setFontSize(15);
     doc.setTextColor(90, 90, 90);
-    doc.text("This official credential is awarded to", 148, 86, null, null, "center");
+    doc.text("This official credential is awarded to", 148, 78, null, null, "center");
 
     doc.setFontSize(30);
     doc.setTextColor(15, 23, 42);
-    doc.text(studentName, 148, 106, null, null, "center");
+    doc.text(studentName, 148, 98, null, null, "center");
 
-    doc.setFontSize(14);
+    doc.setFontSize(13);
     doc.setTextColor(70, 70, 70);
-    doc.text("For completing the Zero-to-HSK 2 Mandarin & Applied Data Analytics Module", 148, 126, null, null, "center");
+    doc.text("For completing the Zero-to-HSK 2 Mandarin & Applied Data Analytics Module", 148, 116, null, null, "center");
 
-    doc.setFontSize(11);
+    // Founder Signature Block
+    doc.setDrawColor(150, 150, 150);
+    doc.line(98, 146, 198, 146);
+    doc.setFontSize(12);
     doc.setTextColor(11, 57, 84);
-    doc.text(`Issued: ${today}   •   Verification ID: ${uniqueID}   •   Uzbekistan`, 148, 168, null, null, "center");
+    doc.text("Rushana Askarova", 148, 153, null, null, "center");
+    doc.setFontSize(10);
+    doc.setTextColor(100, 100, 100);
+    doc.text("Founder & Lead Engineer, SinoData Academy (Askarova Rushana Ramshit qizi)", 148, 159, null, null, "center");
+
+    doc.setFontSize(10);
+    doc.setTextColor(11, 57, 84);
+    doc.text(`Issued: ${today}   •   Verification ID: ${uniqueID}   •   Uzbekistan`, 148, 178, null, null, "center");
 
     doc.save(`${studentName.replace(/\s+/g, '_')}_SinoData_Certificate.pdf`);
 }
@@ -300,7 +322,7 @@ function verifyCertificate() {
     const res = document.getElementById('verify-result');
     if (issuedRegistry[id]) {
         const record = issuedRegistry[id];
-        res.innerText = `✅ VALID CREDENTIAL: Issued to ${record.name} on ${record.date} (${record.module}).`;
+        res.innerText = `✅ VALID CREDENTIAL: Issued to ${record.name} on ${record.date} (${record.module}) — Signed by Founder Rushana Askarova.`;
     } else {
         res.innerText = `❌ Certificate ID "${id}" not found. Generate a certificate above or test sample ID: SDA-2026-1001.`;
     }

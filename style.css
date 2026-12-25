@@ -97,7 +97,7 @@ body {
     display: flex;
     justify-content: center;
     gap: 1rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.8rem;
     flex-wrap: wrap;
 }
 
@@ -118,6 +118,15 @@ body {
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
+}
+
+.metrics-caption {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #fde68a;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
 }
 
 .impact-bar {
@@ -190,6 +199,12 @@ input, select {
     flex: 1;
     min-width: 180px;
     font-size: 0.95rem;
+}
+
+.cert-name-input {
+    border: 2px solid #0b3954;
+    background: #f8fafc;
+    font-weight: 600;
 }
 
 .btn-primary {
@@ -302,8 +317,6 @@ input, select {
     border-radius: 8px;
 }
 
-.pinyin-sub { color: #475569; font-size: 0.9rem; }
-
 .metrics-strip {
     display: flex;
     gap: 0.8rem;
@@ -362,8 +375,47 @@ input, select {
 .info-text { font-weight: 600; color: var(--primary); }
 
 .footer {
+    background: #072538;
+    color: #e2e8f0;
     text-align: center;
-    padding: 2rem 1rem;
-    color: #64748b;
-    font-size: 0.9rem;
+    padding: 2.2rem 1rem;
+    margin-top: 2.5rem;
 }
+
+.footer-founder {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 0.3rem;
+}
+
+.footer-sub {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin-bottom: 1.1rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.social-pill {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: 0.2s;
+}
+
+.social-pill:hover {
+    background: #f59e0b;
+    color: #0f172a;
+    border-color: #f59e0b;
+}
+

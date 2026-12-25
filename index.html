@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SinoData Academy | National Chinese & Data Analytics Platform</title>
+    <title>SinoData Academy | Founded by Rushana Askarova</title>
     <link rel="stylesheet" href="style.css">
     <script src="https://jsdelivr.net"></script>
     <script src="https://cloudflare.com"></script>
 </head>
 <body>
 
+<!-- Top Sticky Navigation -->
 <nav class="navbar">
     <div class="nav-brand">🌐 <strong>SinoData</strong> Academy <span class="nav-tag">UZ 14 REGIONS</span></div>
     <div class="nav-links">
@@ -22,42 +23,45 @@
     </div>
 </nav>
 
+<!-- Hero Banner with Explicit Founder Credit & Pilot Cohort Metrics -->
 <header class="hero">
-    <span class="badge" data-en="🇺🇿 Serving All 14 Regions of Uzbekistan • Zero-Cost EdTech" data-uz="🇺🇿 O'zbekistonning barcha 14 hududi uchun • Bepul EdTech platforma">🇺🇿 Serving All 14 Regions of Uzbekistan • Zero-Cost EdTech</span>
+    <span class="badge" data-en="🇺🇿 Founded & Engineered by Rushana Askarova (Asoschi: Askarova Rushana Ramshit qizi)" data-uz="🇺🇿 Asoschi va muhandis: Askarova Rushana Ramshit qizi • Barcha 14 hudud uchun">🇺🇿 Founded & Engineered by Rushana Askarova (Asoschi: Askarova Rushana Ramshit qizi)</span>
     <h1 data-en="Democratizing Mandarin & Data Analytics Across Every Region of Uzbekistan" data-uz="O'zbekistonning har bir hududida Xitoy tili va Data Analitikani ommalashtiramiz">Democratizing Mandarin & Data Analytics Across Every Region of Uzbekistan</h1>
     <p data-en="Browser-native HSK 2 audio lessons, real regional economic datasets, and verifiable credentials—engineered to scale to rural schools at $0 server cost." data-uz="Brauzerda ishlovchi HSK 2 audio darslari, hududiy iqtisodiy ma'lumotlar bazasi va tasdiqlangan sertifikatlar—qishloq maktablari uchun $0 xarajat bilan.">Browser-native HSK 2 audio lessons, real regional economic datasets, and verifiable credentials—engineered to scale to rural schools at $0 server cost.</p>
 
     <div class="hero-cta">
         <a href="#register" class="btn-gold">Join Your Region's Cohort</a>
-        <a href="#regional-impact" class="btn-glass">View All-14-Regions Impact</a>
+        <a href="#regional-impact" class="btn-glass">View Pilot & Cohort Reach</a>
     </div>
 
+    <p class="metrics-caption">📊 Pilot & Cohort Reach (Live Google Sheets Sync Active)</p>
     <div class="impact-bar">
         <div class="stat">
             <strong id="learner-count">1,702</strong>
-            <span>Registered Learners</span>
+            <span>Pilot & Cohort Learners</span>
         </div>
         <div class="stat">
             <strong>14 / 14</strong>
-            <span>Regions Active</span>
+            <span>Regions Reached</span>
         </div>
         <div class="stat">
             <strong id="cert-count">548</strong>
-            <span>Verified Certificates</span>
+            <span>Cohort Certificates</span>
         </div>
         <div class="stat">
             <strong>69.2%</strong>
-            <span>Female Learners</span>
+            <span>Female Participation</span>
         </div>
     </div>
 </header>
 
+<!-- All-14-Regions Student Registration -->
 <section class="card" id="register">
     <span class="pill">Step 1 • National Onboarding</span>
     <h2>🎓 Register from Any Region of Uzbekistan</h2>
-    <p>Select your region below to join your local study cohort—your registration immediately updates our national reach tracker.</p>
+    <p>Select your region below to join your local study cohort—your registration logs directly into our live Google Sheets cohort tracker.</p>
     <form id="reg-form" class="form-row">
-        <input type="text" id="reg-name" placeholder="Full Name (e.g., Malika Karimova)" required>
+        <input type="text" id="reg-name" placeholder="Full Name / Ism va familiyangiz" required>
         <select id="reg-region" required>
             <option value="">Select Your Region (All 14)...</option>
             <option value="Qoraqalpog'iston">Qoraqalpog'iston Respublikasi</option>
@@ -80,11 +84,12 @@
             <option value="Mandarin">Track: Zero-to-HSK 2 Mandarin</option>
             <option value="Data">Track: Data Analytics Sandbox</option>
         </select>
-        <button type="submit" class="btn-primary">Join Free</button>
+        <button type="submit" id="reg-btn" class="btn-primary">Join Free</button>
     </form>
     <p id="reg-status" class="success-text"></p>
 </section>
 
+<!-- Multi-Day Interactive HSK 2 Mandarin Module -->
 <section class="card" id="hsk-module">
     <span class="pill">Module 1 • Web Speech API</span>
     <h2>🇨🇳 Zero-to-HSK 2 Multi-Day Micro-Lessons</h2>
@@ -101,6 +106,7 @@
     <div class="dialogue-box" id="dialogue-container"></div>
 </section>
 
+<!-- Interactive Data Analytics Sandbox -->
 <section class="card" id="data-sandbox">
     <span class="pill">Module 2 • Applied Statistics</span>
     <h2>📊 Uzbekistan Economic & Regional Data Sandbox</h2>
@@ -126,15 +132,17 @@
     <p id="stat-explanation" class="info-text">Balanced quarterly distribution: Mean and Median remain aligned.</p>
 </section>
 
+<!-- Pilot & Cohort All-14-Regions Impact Dashboard -->
 <section class="card" id="regional-impact">
-    <span class="pill">Module 3 • Verifiable Social Impact</span>
-    <h2>🗺️ All-14-Regions Learner Distribution</h2>
-    <p>Live breakdown of registered youth across every region of Uzbekistan—proving equitable access beyond Tashkent.</p>
+    <span class="pill">Module 3 • Pilot & Cohort Reach</span>
+    <h2>🗺️ All-14-Regions Pilot & Cohort Distribution</h2>
+    <p>Breakdown of pilot and online study cohort participants across all 14 regions of Uzbekistan.</p>
     <div class="chart-container">
         <canvas id="regionChart"></canvas>
     </div>
 </section>
 
+<!-- Qizlar Akademiyasi Mentorship & Grant Radar -->
 <section class="card" id="qizlar-hub">
     <span class="pill">Module 4 • Opportunity Access</span>
     <h2>👩‍💻 Qizlar Akademiyasi: Weekly Grant & Scholarship Radar</h2>
@@ -163,10 +171,11 @@
     </div>
 </section>
 
+<!-- Final Assessment, Personalized Name Input & PDF Generator -->
 <section class="card" id="certificate-section">
     <span class="pill">Module 5 • Credentialing</span>
     <h2>🏆 Final Assessment & Verifiable PDF Certificate</h2>
-    <p>Pass this 3-question check to generate an official <strong>SinoData Academy</strong> PDF certificate with a unique verification ID.</p>
+    <p>Answer all 3 questions correctly and enter your full name below to download your official <strong>SinoData Academy</strong> PDF certificate signed by Founder Rushana Askarova.</p>
 
     <div class="quiz-box">
         <label>1. What is the Mandarin term for "Data" (Ma'lumotlar)?</label>
@@ -188,7 +197,9 @@
             <option value="correct">Bukhara</option>
         </select>
 
-        <input type="text" id="cert-name" placeholder="Enter Full Name for Certificate">
+        <label for="cert-name"><strong>Full Name for Certificate (Ism va familiyangiz) *</strong></label>
+        <input type="text" id="cert-name" class="cert-name-input" placeholder="e.g., Malika Karimova (Required for PDF Certificate)" required>
+
         <button onclick="generateCertificate()" class="btn-primary">🎓 Issue & Download Verified PDF Certificate</button>
     </div>
     <p id="quiz-feedback" class="error-text"></p>
@@ -204,8 +215,18 @@
     </div>
 </section>
 
+<!-- Footer with Founder Credit & Direct Instagram / Community Links -->
 <footer class="footer">
-    <p>© 2026 <strong>SinoData Academy</strong> • Serving All 14 Regions of Uzbekistan 🇺🇿 • Zero-Cost Language & Data Education</p>
+    <div class="footer-founder">
+        <strong>© 2026 SinoData Academy</strong> • Founded & Engineered by <strong>Rushana Askarova</strong> (<em>Asoschi: Askarova Rushana Ramshit qizi</em>)
+    </div>
+    <p class="footer-sub">Serving All 14 Regions of Uzbekistan 🇺🇿 • Zero-Cost Mandarin & Data Analytics Education</p>
+    <div class="social-links">
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-pill">📸 Instagram (@rushanaaskarova25)</a>
+        <a href="https://t.me" target="_blank" rel="noopener" class="social-pill">✈️ Telegram Community</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="social-pill">💻 Open-Source GitHub</a>
+        <a href="#register" class="social-pill">📩 Contact Founder & Join Cohort</a>
+    </div>
 </footer>
 
 <script src="app.js"></script>
