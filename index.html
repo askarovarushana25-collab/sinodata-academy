@@ -175,18 +175,18 @@
 
     <!-- STAGE 3: Python (pandas) & Econometrics OLS Regression Lab -->
     <div class="data-stage hidden" id="stage-3">
-        <h3>Stage 3: Python (<code>pandas</code> & <code>statsmodels</code>) OLS Econometrics</h3>
-        <p>Explore how regional internet speed ($X$, Mbps) predicts HSK exam pass rate ($Y$, %) across Uzbekistan's 14 regions:</p>
+        <h3>Stage 3: Python (<code>pandas</code> &amp; <code>statsmodels</code>) OLS Econometrics</h3>
+        <p>Explore how regional internet speed (X, Mbps) predicts HSK exam pass rate (Y, %) across Uzbekistan's 14 regions:</p>
         <pre class="code-block">import pandas as pd
 import statsmodels.api as sm
 
 df = pd.read_csv("datasets/uzbekistan_regional_data.csv")
 X = sm.add_constant(df["Avg_Internet_Mbps"])
 model = sm.OLS(df["HSK_Pass_Rate_Pct"], X).fit()
-print(model.summary())  # Slope β1 = +0.21, R² = 0.44, p-value = 0.0098</pre>
+print(model.summary())  # Slope β₁ = +0.21, R² = 0.44, p-value = 0.0098</pre>
         <div class="metrics-strip">
-            <div class="metric-pill">Slope ($\beta_1$): <strong>+0.21% / Mbps</strong></div>
-            <div class="metric-pill">R-Squared ($R^2$): <strong>0.44 (Moderate Fit)</strong></div>
+            <div class="metric-pill">Slope (β₁): <strong>+0.21% / Mbps</strong></div>
+            <div class="metric-pill">R-Squared (R²): <strong>0.44 (Moderate Fit)</strong></div>
             <div class="metric-pill">p-value: <strong>0.0098 (Statistically Significant)</strong></div>
         </div>
         <div class="chart-container">
@@ -194,6 +194,8 @@ print(model.summary())  # Slope β1 = +0.21, R² = 0.44, p-value = 0.0098</pre>
         </div>
         <p class="info-text">Econometric Takeaway: Because p = 0.0098 (&lt; 0.05), connectivity significantly boosts learning—proving why SinoData's offline-capable browser design matters for rural areas.</p>
     </div>
+
+
 
     <!-- STAGE 4: Capstone Case Study -->
     <div class="data-stage hidden" id="stage-4">
