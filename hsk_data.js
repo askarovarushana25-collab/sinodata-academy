@@ -764,5 +764,279 @@ window.HSK_DICTIONARY = {
         { hanzi: "顾客", pinyin: "gù kè", en: "customer / client", uz: "mijoz / xaridor", ru: "клиент / покупатель" }
     ]
 };
+window.VIDEO_CURRICULUM = {
+    english: [
+        {
+            id: "eng_1",
+            title: "Lesson 1: 5 English Mistakes Uzbek & Russian Speakers Make",
+            type: "Short (2 min)",
+            youtubeId: "",
+            subUz: "O‘zbek va rus tilida so‘zlashuvchilar eng ko‘p yo‘l qo‘yadigan 5 ta xato ('I am agree' o‘rniga 'I agree').",
+            subRu: "5 частых ошибок в английском ('I agree' вместо 'I am agree', 'I very like' -> 'I really like').",
+            quiz: [
+                { q: "Which sentence is grammatically natural?", options: ["I am agree with you", "I agree with you", "I agreeing you"], answer: 1 },
+                { q: "How do we say 'Menga bu juda yoqadi' naturally?", options: ["I very like it", "I really like it", "I much like it"], answer: 1 },
+                { q: "Which preposition follows 'depend'?", options: ["depend from", "depend on", "depend of"], answer: 1 }
+            ]
+        },
+        {
+            id: "eng_mc1",
+            title: "Masterclass 1: Complete English Tense Map in 10 Minutes",
+            type: "Masterclass (10 min)",
+            youtubeId: "",
+            subUz: "Ingliz tilidagi barcha asosiy zamonlarni bitta mantiqiy jadval orqali 10 daqiqada tushunib oling.",
+            subRu: "Полная карта времён английского языка за 10 минут без зубрёжки.",
+            quiz: [
+                { q: "Which tense connects a past action to the present result?", options: ["Past Simple", "Present Perfect", "Future Simple"], answer: 1 },
+                { q: "Choose the correct form: 'She ___ data analytics since 2025.'", options: ["studied", "has been studying", "is study"], answer: 1 },
+                { q: "Which tense describes a scheduled future timetable?", options: ["Present Simple", "Past Continuous", "Past Perfect"], answer: 0 }
+            ]
+        }
+    ],
+    data: [
+        {
+            id: "data_1",
+            title: "Lesson 1: Excel =AVERAGE vs. =MEDIAN on Uzbekistan Regional Data",
+            type: "Short (2 min)",
+            youtubeId: "",
+            subUz: "Nima uchun o‘rtacha ish haqini hisoblashda MEDIAN ko‘rsatkichi AVERAGE dan aniqroq natija beradi.",
+            subRu: "Почему при анализе доходов регионов МЕДИАНА точнее СРЕДНЕГО ЗНАЧЕНИЯ из-за выбросов.",
+            quiz: [
+                { q: "Which metric is less distorted by extreme high salaries (outliers)?", options: ["Mean (=AVERAGE)", "Median (=MEDIAN)", "Sum (=SUM)"], answer: 1 },
+                { q: "In Excel, every formula must begin with:", options: ["#", "=", "@"], answer: 1 },
+                { q: "Which SQL clause filters rows before grouping?", options: ["WHERE", "ORDER BY", "DISTINCT"], answer: 0 }
+            ]
+        }
+    ],
+    hsk1: [
+        {
+            id: "hsk1_1",
+            title: "HSK 1 Lesson 1: Mastering the 4 Mandarin Tones & Greetings",
+            type: "Short (2 min)",
+            youtubeId: "",
+            subUz: "Xitoy tilidagi 4 ta ohang (ton) va 'Nǐ hǎo' salomlashish qoidalari.",
+            subRu: "4 тона китайского языка и базовые приветствия с правильной интонацией.",
+            quiz: [
+                { q: "How many main tones exist in Mandarin Chinese?", options: ["2", "4 (+ neutral tone)", "6"], answer: 1 },
+                { q: "What does '谢谢 (xiè xie)' mean?", options: ["Goodbye", "Thank you", "Sorry"], answer: 1 },
+                { q: "How do you say 'Student' in Mandarin?", options: ["老师 (lǎo shī)", "学生 (xué sheng)", "朋友 (péng you)"], answer: 1 }
+            ]
+        }
+    ],
+    hsk2: [
+        {
+            id: "hsk2_1",
+            title: "HSK 2 Lesson 1: Making Comparisons With 比 (bǐ)",
+            type: "Short (2 min)",
+            youtubeId: "",
+            subUz: "Xitoy tilida '比 (bǐ)' yordamida ikki narsani taqqoslash formulasi.",
+            subRu: "Сравнительные конструкции с предлогом 比 (bǐ) в китайском языке.",
+            quiz: [
+                { q: "Which word is used to compare A and B ('A is taller than B')?", options: ["比 (bǐ)", "和 (hé)", "在 (zài)"], answer: 0 },
+                { q: "What does '准备 (zhǔn bèi)' mean?", options: ["To forget", "To prepare", "To finish"], answer: 1 },
+                { q: "Translate '考试 (kǎo shì)':", options: ["Exam", "Holiday", "Book"], answer: 0 }
+            ]
+        }
+    ],
+    hsk3: [
+        {
+            id: "hsk3_1",
+            title: "HSK 3 Lesson 1: Connectors 虽然…但是… (Although... Yet...)",
+            type: "Short (3 min)",
+            youtubeId: "",
+            subUz: "HSK 3 imtihonida eng ko‘p tushadigan '虽然…但是…' bog‘lovchisi.",
+            subRu: "Ключевая грамматическая конструкция HSK 3: 虽然…但是… (хотя..., но...).",
+            quiz: [
+                { q: "Which pair means 'Although..., yet...' in Mandarin?", options: ["因为…所以…", "虽然…但是…", "不但…而且…"], answer: 1 },
+                { q: "What does '机会 (jī huì)' mean?", options: ["Opportunity", "Difficulty", "Weather"], answer: 0 },
+                { q: "Translate '提高水平 (tí gāo shuǐ píng)':", options: ["Improve level", "Lower price", "Change time"], answer: 0 }
+            ]
+        }
+    ],
+    hsk4: [
+        {
+            id: "hsk4_1",
+            title: "HSK 4 Masterclass: China Scholarship (CSC) & Economic Vocabulary",
+            type: "Masterclass (9 min)",
+            youtubeId: "",
+            subUz: "Xitoy grantlariga (CSC) hujjat topshirish va iqtisodiy matnlarni tushunish uchun HSK 4 so‘zlari.",
+            subRu: "Лексика HSK 4 для подачи на гранты Китая (CSC) и чтения экономических текстов.",
+            quiz: [
+                { q: "What is the Mandarin word for 'Scholarship'?", options: ["奖学金 (jiǎng xué jīn)", "图书馆 (tú shū guǎn)", "办公室 (bàn gōng shì)"], answer: 0 },
+                { q: "Translate '数据分析 (shù jù fēn xī)':", options: ["Data analysis", "Web design", "Language test"], answer: 0 },
+                { q: "What does '国际 (guó jì)' mean?", options: ["Local", "International", "Private"], answer: 1 }
+            ]
+        }
+    ],
+    uni: [
+        {
+            id: "uni_1",
+            title: "Semester 2 — Macroeconomics: Central Bank Inflation & Interest Rate Transmission",
+            type: "Uni Module (5 min)",
+            youtubeId: "",
+            subUz: "Markaziy bank asosiy stavkasi inflyatsiya va yalpi talabga qanday ta’sir qilishini sodda tilda tushuntiramiz.",
+            subRu: "Как ключевая ставка Центрального банка влияет на инфляцию и совокупный спрос.",
+            quiz: [
+                { q: "When a Central Bank raises the policy interest rate to curb inflation, borrowing costs:", options: ["Decrease", "Increase", "Stay zero"], answer: 1 },
+                { q: "In OLS regression, R² measures:", options: ["Sample size", "Share of variance explained by the model", "Standard error"], answer: 1 },
+                { q: "In project appraisal, a positive Net Present Value (NPV > 0) implies:", options: ["Reject project", "Project adds net economic value", "Zero discount rate"], answer: 1 }
+            ]
+        }
+    ]
+};
+
+window.MOCK_EXAMS = {
+    "1_1": {
+        title: "HSK Level 1 — Mock Exam #1",
+        minutes: 15,
+        questions: [
+            { q: "1. Choose the meaning of 你好 (nǐ hǎo):", options: ["Thank you", "Hello", "Goodbye"], answer: 1 },
+            { q: "2. 我是学生 (Wǒ shì xué sheng) means:", options: ["I am a teacher", "I am a student", "I am Chinese"], answer: 1 },
+            { q: "3. Which word means 'Tomorrow'?", options: ["今天 (jīn tiān)", "昨天 (zuó tiān)", "明天 (míng tiān)"], answer: 2 },
+            { q: "4. Complete: 谢谢你！— ____。", options: ["不客气", "再见", "对不起"], answer: 0 },
+            { q: "5. 我学习汉语 means:", options: ["I work in China", "I study Mandarin Chinese", "I have a friend"], answer: 1 }
+        ]
+    },
+    "1_2": {
+        title: "HSK Level 1 — Mock Exam #2",
+        minutes: 15,
+        questions: [
+            { q: "1. 他是我的老师 means:", options: ["He is my friend", "He is my teacher", "He is my father"], answer: 1 },
+            { q: "2. Which word means 'Hospital'?", options: ["商店 (shāng diàn)", "医院 (yī yuàn)", "饭馆 (fàn guǎn)"], answer: 1 },
+            { q: "3. 今天天气很冷 means:", options: ["Today the weather is very hot", "Today the weather is very cold", "Tomorrow will rain"], answer: 1 },
+            { q: "4. Choose the correct measure word: 三___书 (three books):", options: ["个 (gè)", "本 (běn)", "块 (kuài)"], answer: 1 },
+            { q: "5. 你叫什么名字？asks for:", options: ["Your age", "Your name", "Your address"], answer: 1 }
+        ]
+    },
+    "1_3": {
+        title: "HSK Level 1 — Mock Exam #3",
+        minutes: 15,
+        questions: [
+            { q: "1. 我想去中国学习 means:", options: ["I went to China", "I want to go to China to study", "I live in Beijing"], answer: 1 },
+            { q: "2. Which word means 'Airplane'?", options: ["出租车 (chū zū chē)", "飞机 (fēi jī)", "火车站 (huǒ chē zhàn)"], answer: 1 },
+            { q: "3. 这个苹果多少钱？asks:", options: ["Where is the apple?", "How much is this apple?", "Do you like apples?"], answer: 1 },
+            { q: "4. Complete: 对不起！— ____。", options: ["没关系", "不客气", "很高兴"], answer: 0 },
+            { q: "5. 下午两点我去商店 means:", options: ["At 2:00 PM I go to the shop", "At 2:00 AM I sleep", "Yesterday I bought clothes"], answer: 0 }
+        ]
+    },
+    "2_1": {
+        title: "HSK Level 2 — Mock Exam #1",
+        minutes: 20,
+        questions: [
+            { q: "1. 今天比昨天冷 means:", options: ["Today is colder than yesterday", "Yesterday was colder", "Today is very hot"], answer: 0 },
+            { q: "2. 我正在准备考试 means:", options: ["I finished the exam", "I am preparing for the exam", "I failed the exam"], answer: 1 },
+            { q: "3. Which word means 'Company'?", options: ["学校", "公司", "医院"], answer: 1 },
+            { q: "4. 希望 (xī wàng) translates to:", options: ["To hope", "To forget", "To sleep"], answer: 0 },
+            { q: "5. 非常高兴 means:", options: ["A little sad", "Extremely happy", "Very tired"], answer: 1 }
+        ]
+    },
+    "2_2": {
+        title: "HSK Level 2 — Mock Exam #2",
+        minutes: 20,
+        questions: [
+            { q: "1. 虽然下雨了，但是我还是去跑步了 means:", options: ["Because it rained, I stayed home", "Although it rained, I still went jogging", "If it rains, I will jog"], answer: 1 },
+            { q: "2. Which word means 'Airport'?", options: ["火车站", "机场", "宾馆"], answer: 1 },
+            { q: "3. 请问，去地铁站怎么走？asks:", options: ["How much is the metro ticket?", "Excuse me, how do I get to the metro station?", "When does the metro close?"], answer: 1 },
+            { q: "4. 这件衣服很便宜 means:", options: ["This piece of clothing is very cheap", "This room is very expensive", "This book is very long"], answer: 0 },
+            { q: "5. 我已经吃过早饭了 means:", options: ["I haven't eaten breakfast yet", "I have already eaten breakfast", "I am cooking breakfast"], answer: 1 }
+        ]
+    },
+    "2_3": {
+        title: "HSK Level 2 — Mock Exam #3",
+        minutes: 20,
+        questions: [
+            { q: "1. 每天早上七点起床 means:", options: ["Wake up at 7:00 every morning", "Go to sleep at 7:00 PM", "Go to work at 9:00 AM"], answer: 0 },
+            { q: "2. Which word means 'Delicious'?", options: ["好看", "好吃", "好玩"], answer: 1 },
+            { q: "3. 医生让我多喝水、多休息 means:", options: ["The doctor told me to drink more water and rest more", "The teacher asked me to read more", "My friend invited me to swim"], answer: 0 },
+            { q: "4. 离这儿不远 means:", options: ["Very far from here", "Not far from here", "Inside here"], answer: 1 },
+            { q: "5. 祝你生日快乐！means:", options: ["Welcome to China!", "Happy Birthday to you!", "Have a safe trip!"], answer: 1 }
+        ]
+    },
+    "3_1": {
+        title: "HSK Level 3 — Mock Exam #1",
+        minutes: 25,
+        questions: [
+            { q: "1. ____下雨了，____我们还是去上课了。", options: ["因为…所以…", "虽然…但是…", "如果…就…"], answer: 1 },
+            { q: "2. 提高汉语水平 means:", options: ["Improve Chinese proficiency level", "Cancel Chinese class", "Buy a Chinese book"], answer: 0 },
+            { q: "3. Which word means 'Opportunity'?", options: ["环境", "机会", "习惯"], answer: 1 },
+            { q: "4. 决定 (jué dìng) means:", options: ["To decide", "To explain", "To borrow"], answer: 0 },
+            { q: "5. 经济发展 means:", options: ["Cultural exchange", "Economic development", "Environmental protection"], answer: 1 }
+        ]
+    },
+    "3_2": {
+        title: "HSK Level 3 — Mock Exam #2",
+        minutes: 25,
+        questions: [
+            { q: "1. 他不但会说英语，____会说汉语。", options: ["而且", "但是", "所以"], answer: 0 },
+            { q: "2. 请把护照给我看一下 uses 把 to:", options: ["Indicate passive voice", "Place the object (passport) before the verb", "Ask a yes/no question"], answer: 1 },
+            { q: "3. Which word means 'To solve / resolve'?", options: ["解决 (jiě jué)", "解释 (jiě shì)", "结束 (jié shù)"], answer: 0 },
+            { q: "4. 我对数据分析非常感兴趣 means:", options: ["I am very interested in data analysis", "I am worried about data analysis", "I forgot data analysis"], answer: 0 },
+            { q: "5. 根据调查结果 means:", options: ["According to the survey results", "Before the meeting starts", "Besides the city center"], answer: 0 }
+        ]
+    },
+    "3_3": {
+        title: "HSK Level 3 — Mock Exam #3",
+        minutes: 25,
+        questions: [
+            { q: "1. 作业已经做完了，你可以放心了 means:", options: ["The homework is finished, you can rest assured", "The homework is too difficult", "Please review your homework"], answer: 0 },
+            { q: "2. Which word means 'Environment'?", options: ["环境 (huán jìng)", "成绩 (chéng jì)", "菜单 (cài dān)"], answer: 0 },
+            { q: "3. 努力复习才能考出好成绩 means:", options: ["Only by reviewing diligently can you get good exam results", "Exams are always easy", "Never worry about grades"], answer: 0 },
+            { q: "4. 电脑被弟弟拿走了 uses 被 to show:", options: ["The computer was taken away by younger brother", "Younger brother bought a computer", "The computer is broken"], answer: 0 },
+            { q: "5. 参加国际会议 means:", options: ["Participate in an international conference", "Leave the office early", "Translate an email"], answer: 0 }
+        ]
+    },
+    "4_1": {
+        title: "HSK Level 4 — Mock Exam #1",
+        minutes: 30,
+        questions: [
+            { q: "1. 申请中国政府奖学金 means:", options: ["Apply for the Chinese Government Scholarship", "Graduate from high school", "Open a bank account"], answer: 0 },
+            { q: "2. 数据分析能力越来越重要 means:", options: ["Data analysis skills are increasingly important", "Data is hard to find", "Languages are unnecessary"], answer: 0 },
+            { q: "3. 提高国际竞争力 means:", options: ["Reduce international trade", "Enhance international competitiveness", "Study local history"], answer: 1 },
+            { q: "4. 积累工作经验 means:", options: ["Accumulate work experience", "Quit a job", "Change major"], answer: 0 },
+            { q: "5. 尽管面临困难，她依然取得了成功 emphasizes:", options: ["She succeeded despite facing difficulties", "She gave up early", "She avoided all challenges"], answer: 0 }
+        ]
+    },
+    "4_2": {
+        title: "HSK Level 4 — Mock Exam #2",
+        minutes: 30,
+        questions: [
+            { q: "1. 不管遇到什么困难，我们都不能放弃 means:", options: ["No matter what difficulties we encounter, we must not give up", "Because it is difficult, we should stop", "We rarely meet difficulties"], answer: 0 },
+            { q: "2. Which word means 'Responsible for'?", options: ["负责 (fù zé)", "符合 (fú hé)", "丰富 (fēng fù)"], answer: 0 },
+            { q: "3. 调查显示，掌握外语和数字技能能提高收入 means:", options: ["Surveys show mastering foreign languages and digital skills increases income", "Surveys are expensive to conduct", "Income does not depend on skills"], answer: 0 },
+            { q: "4. 按时完成任务 means:", options: ["Complete the task on time", "Postpone the task", "Refuse the task"], answer: 0 },
+            { q: "5. 互相交流学习经验 means:", options: ["Exchange study experiences with each other", "Study alone silently", "Copy someone's homework"], answer: 0 }
+        ]
+    },
+    "4_3": {
+        title: "HSK Level 4 — Mock Exam #3",
+        minutes: 30,
+        questions: [
+            { q: "1. 既然你已经决定了，就应该坚持下去 means:", options: ["Since you have already decided, you should persist", "Even if you decide, change your mind", "You haven't decided yet"], answer: 0 },
+            { q: "2. Which word means 'Standard / criterion'?", options: ["标准 (biāo zhǔn)", "表格 (biǎo gé)", "表示 (biǎo shì)"], answer: 0 },
+            { q: "3. 教育对国家经济发展起着关键作用 means:", options: ["Education plays a crucial role in national economic development", "Economic growth slows down education", "Education is unrelated to technology"], answer: 0 },
+            { q: "4. 降低成本、提高效率 means:", options: ["Lower costs and improve efficiency", "Increase costs and reduce output", "Ignore budget limits"], answer: 0 },
+            { q: "5. 通过不断努力，她的汉语说得越来越流利了 means:", options: ["Through continuous effort, she speaks Chinese more and more fluently", "She stopped practicing Chinese", "Chinese grammar is impossible"], answer: 0 }
+        ]
+    }
+};
+
+window.ENGLISH_SECTOR_CARDS = [
+    {
+        title: "1. Core Grammar & Tenses (UZ / RU Guide)",
+        uz: "O‘zbek tilidagi fe’l zamonlari bilan ingliz tilidagi Present Perfect va Past Simple farqlarini aniq misollar bilan o‘rganing.",
+        ru: "Чёткое сравнение времён русского и английского языков (Present Perfect vs. Past Simple, артикли a/an/the)."
+    },
+    {
+        title: "2. Academic Writing & Scholarship Essays",
+        uz: "Xalqaro grantlar (CSC, Chevening, UN) uchun motivatsion xat va akademik esse yozishning 4 bosqichli formulasi.",
+        ru: "Структура мотивационных писем и академических эссе для международных стипендий и университетов."
+    },
+    {
+        title: "3. English for Data Analytics, Economics & Tech",
+        uz: "SQL, Excel, Python va iqtisodiy tahlil bo‘yicha xalqaro jamoalarda ishlash uchun zarur 150 ta professional atama.",
+        ru: "150 ключевых терминов для работы в сфере Data Analytics, экономики и международных IT-проектов."
+    }
+];
+
 
 
