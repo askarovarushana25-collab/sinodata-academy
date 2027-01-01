@@ -607,8 +607,15 @@
                 '<div class="name">' + name.toUpperCase() + "</div>" +
                 '<div class="sub">has successfully completed coursework &amp; mastery assessments in</div>' +
                 '<div class="track">' + track + "</div>" +
-                '<div class="meta">' +
+                '<div class="meta" style="align-items:flex-end;">' +
                 "<span><strong>Certificate ID:</strong> " + certId + "</span>" +
+                "<span><strong>Issued:</strong> " + issueDate + "</span>" +
+                '<span style="text-align:center;">' +
+                '<img src="signature.png" alt="Rushana Askarova Signature" style="height:48px;display:block;margin:0 auto 2px;filter:contrast(2.4) brightness(1.25);mix-blend-mode:multiply;" />' +
+                "<strong>Founder &amp; Author:</strong> Rushana Askarova" +
+                "</span>" +
+                "</div></div>" +
+
                 "<span><strong>Issued:</strong> " + issueDate + "</span>" +
                 "<span><strong>Founder &amp; Author:</strong> Rushana Askarova</span>" +
                 "</div></div>" +
