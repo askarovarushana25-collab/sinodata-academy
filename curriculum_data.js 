@@ -1,0 +1,185 @@
+window.VIDEO_CURRICULUM = {
+  english: [
+    {
+      id: "eng_1",
+      title: "Lesson 1: 5 English Mistakes Uzbek & Russian Speakers Make",
+      type: "Short (2 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "O‘zbek va rus tilida so‘zlashuvchilar eng ko‘p yo‘l qo‘yadigan 5 ta xato ('I am agree' o‘rniga 'I agree').",
+      subRu: "5 частых ошибок в английском ('I agree' вместо 'I am agree', 'I very like' -> 'I really like').",
+      quiz: [
+        { q: "Which sentence is grammatically natural?", options: ["I am agree with you", "I agree with you", "I agreeing you"], answer: 1 },
+        { q: "How do we say 'Menga bu juda yoqadi' naturally?", options: ["I very like it", "I really like it", "I much like it"], answer: 1 },
+        { q: "Which preposition follows 'depend'?", options: ["depend from", "depend on", "depend of"], answer: 1 }
+      ]
+    },
+    {
+      id: "eng_mc1",
+      title: "Masterclass 1: Complete English Tense Map in 10 Minutes",
+      type: "Masterclass (10 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "Ingliz tilidagi barcha asosiy zamonlarni bitta mantiqiy jadval orqali 10 daqiqada tushunib oling.",
+      subRu: "Полная карта времён английского языка за 10 минут без зубрёжки.",
+      quiz: [
+        { q: "Which tense connects a past action to the present result?", options: ["Past Simple", "Present Perfect", "Future Simple"], answer: 1 },
+        { q: "Choose the correct form: 'She ___ data analytics since 2025.'", options: ["studied", "has been studying", "is study"], answer: 1 },
+        { q: "Which tense describes a scheduled future timetable?", options: ["Present Simple", "Past Continuous", "Past Perfect"], answer: 0 }
+      ]
+    }
+  ],
+  data: [
+    {
+      id: "data_1",
+      title: "Lesson 1: Excel =AVERAGE vs. =MEDIAN on Uzbekistan Regional Data",
+      type: "Short (2 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "Nima uchun o‘rtacha ish haqini hisoblashda MEDIAN ko‘rsatkichi AVERAGE dan aniqroq natija beradi.",
+      subRu: "Почему при анализе доходов регионов МЕДИАНА точнее СРЕДНЕГО ЗНАЧЕНИЯ из-за выбросов.",
+      quiz: [
+        { q: "Which metric is less distorted by extreme high salaries (outliers)?", options: ["Mean (=AVERAGE)", "Median (=MEDIAN)", "Sum (=SUM)"], answer: 1 },
+        { q: "In Excel, every formula must begin with:", options: ["#", "=", "@"], answer: 1 },
+        { q: "Which SQL clause filters rows before grouping?", options: ["WHERE", "ORDER BY", "DISTINCT"], answer: 0 }
+      ]
+    }
+  ],
+  hsk1: [
+    {
+      id: "hsk1_1",
+      title: "HSK 1 Lesson 1: Mastering the 4 Mandarin Tones & Greetings",
+      type: "Short (2 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "Xitoy tilidagi 4 ta ohang (ton) va 'Nǐ hǎo' salomlashish qoidalari.",
+      subRu: "4 тона китайского языка и базовые приветствия с правильной интонацией.",
+      quiz: [
+        { q: "How many main tones exist in Mandarin Chinese?", options: ["2", "4 (+ neutral tone)", "6"], answer: 1 },
+        { q: "What does '谢谢 (xiè xie)' mean?", options: ["Goodbye", "Thank you", "Sorry"], answer: 1 },
+        { q: "How do you say 'Student' in Mandarin?", options: ["老师 (lǎo shī)", "学生 (xué sheng)", "朋友 (péng you)"], answer: 1 }
+      ]
+    }
+  ],
+  hsk2: [
+    {
+      id: "hsk2_1",
+      title: "HSK 2 Lesson 1: Making Comparisons With 比 (bǐ)",
+      type: "Short (2 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "Xitoy tilida '比 (bǐ)' yordamida ikki narsani taqqoslash formulasi.",
+      subRu: "Сравнительные конструкции с предлогом 比 (bǐ) в китайском языке.",
+      quiz: [
+        { q: "Which word is used to compare A and B ('A is taller than B')?", options: ["比 (bǐ)", "和 (hé)", "在 (zài)"], answer: 0 },
+        { q: "What does '准备 (zhǔn bèi)' mean?", options: ["To forget", "To prepare", "To finish"], answer: 1 },
+        { q: "Translate '考试 (kǎo shì)':", options: ["Exam", "Holiday", "Book"], answer: 0 }
+      ]
+    }
+  ],
+  hsk3: [
+    {
+      id: "hsk3_1",
+      title: "HSK 3 Lesson 1: Connectors 虽然…但是… (Although... Yet...)",
+      type: "Short (3 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "HSK 3 imtihonida eng ko‘p tushadigan '虽然…但是…' bog‘lovchisi.",
+      subRu: "Ключевая грамматическая конструкция HSK 3: 虽然…但是… (хотя..., но...).",
+      quiz: [
+        { q: "Which pair means 'Although..., yet...' in Mandarin?", options: ["因为…所以…", "虽然…但是…", "不但…而且…"], answer: 1 },
+        { q: "What does '机会 (jī huì)' mean?", options: ["Opportunity", "Difficulty", "Weather"], answer: 0 },
+        { q: "Translate '提高水平 (tí gāo shuǐ píng)':", options: ["Improve level", "Lower price", "Change time"], answer: 0 }
+      ]
+    }
+  ],
+  hsk4: [
+    {
+      id: "hsk4_1",
+      title: "HSK 4 Masterclass: China Scholarship (CSC) & Economic Vocabulary",
+      type: "Masterclass (9 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "Xitoy grantlariga (CSC) hujjat topshirish va iqtisodiy matnlarni tushunish uchun HSK 4 so‘zlari.",
+      subRu: "Лексика HSK 4 для подачи на гранты Китая (CSC) и чтения экономических текстов.",
+      quiz: [
+        { q: "What is the Mandarin word for 'Scholarship'?", options: ["奖学金 (jiǎng xué jīn)", "图书馆 (tú shū guǎn)", "办公室 (bàn gōng shì)"], answer: 0 },
+        { q: "Translate '数据分析 (shù jù fēn xī)':", options: ["Data analysis", "Web design", "Language test"], answer: 0 },
+        { q: "What does '国际 (guó jì)' mean?", options: ["Local", "International", "Private"], answer: 1 }
+      ]
+    }
+  ],
+  uni: [
+    {
+      id: "uni_1",
+      title: "Semester 2 — Macroeconomics: Central Bank Inflation & Interest Rate Transmission",
+      type: "Uni Module (5 min)",
+      youtubeId: "dQw4w9WgXcQ",
+      subUz: "Markaziy bank asosiy stavkasi inflyatsiya va yalpi talabga qanday ta’sir qilishini sodda tilda tushuntiramiz.",
+      subRu: "Как ключевая ставка Центрального банка влияет на инфляцию и совокупный спрос.",
+      quiz: [
+        { q: "When a Central Bank raises the policy interest rate to curb inflation, borrowing costs:", options: ["Decrease", "Increase", "Stay zero"], answer: 1 },
+        { q: "In OLS regression, R² measures:", options: ["Sample size", "Share of variance explained by the model", "Standard error"], answer: 1 },
+        { q: "In project appraisal, a positive Net Present Value (NPV > 0) implies:", options: ["Reject project", "Project adds net economic value", "Zero discount rate"], answer: 1 }
+      ]
+    }
+  ]
+};
+
+window.MOCK_EXAMS = {
+  "1_1": {
+    title: "HSK Level 1 — Official Format Mock Exam #1",
+    minutes: 15,
+    questions: [
+      { q: "1. Choose the meaning of 你好 (nǐ hǎo):", options: ["Thank you", "Hello", "Goodbye"], answer: 1 },
+      { q: "2. 我是学生 (Wǒ shì xué sheng) means:", options: ["I am a teacher", "I am a student", "I am Chinese"], answer: 1 },
+      { q: "3. Which word means 'Tomorrow'?", options: ["今天 (jīn tiān)", "昨天 (zuó tiān)", "明天 (míng tiān)"], answer: 2 },
+      { q: "4. Complete: 谢谢你！— ____。", options: ["不客气", "再见", "对不起"], answer: 0 },
+      { q: "5. 我学习汉语 means:", options: ["I work in China", "I study Mandarin Chinese", "I have a friend"], answer: 1 }
+    ]
+  },
+  "2_1": {
+    title: "HSK Level 2 — Official Format Mock Exam #1",
+    minutes: 20,
+    questions: [
+      { q: "1. 今天比昨天冷 means:", options: ["Today is colder than yesterday", "Yesterday was colder", "Today is very hot"], answer: 0 },
+      { q: "2. 我正在准备考试 means:", options: ["I finished the exam", "I am preparing for the exam", "I failed the exam"], answer: 1 },
+      { q: "3. Which word means 'Company'?", options: ["学校", "公司", "医院"], answer: 1 },
+      { q: "4. 希望 (xī wàng) translates to:", options: ["To hope", "To forget", "To sleep"], answer: 0 },
+      { q: "5. 非常高兴 means:", options: ["A little sad", "Extremely happy", "Very tired"], answer: 1 }
+    ]
+  },
+  "3_1": {
+    title: "HSK Level 3 — Official Format Mock Exam #1",
+    minutes: 25,
+    questions: [
+      { q: "1. ____下雨了，____我们还是去上课了。", options: ["因为…所以…", "虽然…但是…", "如果…就…"], answer: 1 },
+      { q: "2. 提高汉语水平 means:", options: ["Improve Chinese proficiency level", "Cancel Chinese class", "Buy a Chinese book"], answer: 0 },
+      { q: "3. Which word means 'Opportunity'?", options: ["环境", "机会", "习惯"], answer: 1 },
+      { q: "4. 决定 (jué dìng) means:", options: ["To decide", "To explain", "To borrow"], answer: 0 },
+      { q: "5. 经济发展 means:", options: ["Cultural exchange", "Economic development", "Environmental protection"], answer: 1 }
+    ]
+  },
+  "4_1": {
+    title: "HSK Level 4 — Official Format Mock Exam #1",
+    minutes: 30,
+    questions: [
+      { q: "1. 申请中国政府奖学金 means:", options: ["Apply for the Chinese Government Scholarship", "Graduate from high school", "Open a bank account"], answer: 0 },
+      { q: "2. 数据分析能力越来越重要 means:", options: ["Data analysis skills are increasingly important", "Data is hard to find", "Languages are unnecessary"], answer: 0 },
+      { q: "3. 提高国际竞争力 means:", options: ["Reduce international trade", "Enhance international competitiveness", "Study local history"], answer: 1 },
+      { q: "4. 积累工作经验 means:", options: ["Accumulate work experience", "Quit a job", "Change major"], answer: 0 },
+      { q: "5. 尽管面临困难，她依然取得了成功 emphasizes:", options: ["She succeeded despite facing difficulties", "She gave up early", "She avoided all challenges"], answer: 0 }
+    ]
+  }
+};
+
+window.ENGLISH_SECTOR_CARDS = [
+  {
+    title: "1. Core Grammar & Tenses (UZ / RU Guide)",
+    uz: "O‘zbek tilidagi fe’l zamonlari bilan ingliz tilidagi Present Perfect va Past Simple farqlarini aniq misollar bilan o‘rganing.",
+    ru: "Чёткое сравнение времён русского и английского языков (Present Perfect vs. Past Simple, артикли a/an/the)."
+  },
+  {
+    title: "2. Academic Writing & Scholarship Essays",
+    uz: "Xalqaro grantlar (CSC, Chevening, UN) uchun motivatsion xat va akademik esse yozishning 4 bosqichli formulasi.",
+    ru: "Структура мотивационных писем и академических эссе для международных стипендий и университетов."
+  },
+  {
+    title: "3. English for Data Analytics, Economics & Tech",
+    uz: "SQL, Excel, Python va iqtisodiy tahlil bo‘yicha xalqaro jamoalarda ishlash uchun zarur 150 ta professional atama.",
+    ru: "150 ключевых терминов для работы в сфере Data Analytics, экономики и международных IT-проектов."
+  }
+];
