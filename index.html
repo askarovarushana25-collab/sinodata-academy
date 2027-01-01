@@ -50,10 +50,34 @@
 
 <header class="topbar">
     <div class="container topbar-inner">
-        <div class="brand">
-            <span class="badge-flag">🇺🇿 14 Regions • 100% Free EdTech</span>
-            <h1>SinoData Academy <span class="ver">v3.0</span></h1>
+        <div class="brand" style="display:flex;align-items:center;gap:12px;">
+            <svg viewBox="0 0 512 512" width="46" height="46" style="flex-shrink:0;">
+                <defs>
+                    <linearGradient id="navBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a8a"/>
+                    </linearGradient>
+                    <linearGradient id="navGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#f59e0b"/><stop offset="50%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#d97706"/>
+                    </linearGradient>
+                    <linearGradient id="navBar" x1="0%" y1="100%" x2="0%" y2="0%">
+                        <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34d399"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="256" cy="256" r="244" fill="url(#navBg)" stroke="url(#navGold)" stroke-width="14"/>
+                <rect x="156" y="220" width="36" height="82" rx="8" fill="#38bdf8"/>
+                <rect x="208" y="182" width="36" height="120" rx="8" fill="url(#navBar)"/>
+                <rect x="260" y="142" width="36" height="160" rx="8" fill="#60a5fa"/>
+                <rect x="312" y="112" width="36" height="190" rx="8" fill="url(#navGold)"/>
+                <path d="M 122 288 Q 256 175 390 258" fill="none" stroke="url(#navGold)" stroke-width="14" stroke-linecap="round"/>
+                <text x="256" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="800" fill="#ffffff">SINODATA</text>
+                <text x="256" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fbbf24">ACADEMY</text>
+            </svg>
+            <div>
+                <span class="badge-flag">🇺🇿 14 Regions • 100% Free EdTech</span>
+                <h1>SinoData Academy <span class="ver">v3.0</span></h1>
+            </div>
         </div>
+
         <div class="lang-switch" role="group" aria-label="Language switcher">
             <button class="lang-btn active" data-lang="en">EN</button>
             <button class="lang-btn" data-lang="uz">UZ</button>

@@ -585,6 +585,17 @@
                 "@media print { body { background: #fff; } .cert { box-shadow: none; width: 100%; } }" +
                 "</style></head><body>" +
                 '<div class="cert">' +
+                '<svg viewBox="0 0 512 512" width="74" height="74" style="margin-bottom:8px;">' +
+                '<circle cx="256" cy="256" r="244" fill="#0f172a" stroke="#f59e0b" stroke-width="14"/>' +
+                '<rect x="156" y="220" width="36" height="82" rx="8" fill="#38bdf8"/>' +
+                '<rect x="208" y="182" width="36" height="120" rx="8" fill="#10b981"/>' +
+                '<rect x="260" y="142" width="36" height="160" rx="8" fill="#60a5fa"/>' +
+                '<rect x="312" y="112" width="36" height="190" rx="8" fill="#fbbf24"/>' +
+                '<path d="M 122 288 Q 256 175 390 258" fill="none" stroke="#fbbf24" stroke-width="14" stroke-linecap="round"/>' +
+                '<text x="256" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="800" fill="#ffffff">SINODATA</text>' +
+                '<text x="256" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fbbf24">ACADEMY</text>' +
+                '</svg>' +
+
                 '<div class="org">🇺🇿 SINODATA ACADEMY • REPUBLIC OF UZBEKISTAN</div>' +
                 "<h1>CERTIFICATE OF ACHIEVEMENT</h1>" +
                 '<div class="sub">This officially certifies that</div>' +
