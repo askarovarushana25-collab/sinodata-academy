@@ -51,29 +51,39 @@
 <header class="topbar">
     <div class="container topbar-inner">
         <div class="brand" style="display:flex;align-items:center;gap:12px;">
-            <svg viewBox="0 0 512 512" width="46" height="46" style="flex-shrink:0;">
+            <svg viewBox="0 0 512 512" width="52" height="52" style="flex-shrink:0;">
                 <defs>
-                    <linearGradient id="navBg" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a8a"/>
+                    <linearGradient id="luxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#091124"/><stop offset="100%" stop-color="#17337a"/>
                     </linearGradient>
-                    <linearGradient id="navGold" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stop-color="#f59e0b"/><stop offset="50%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#d97706"/>
+                    <linearGradient id="luxGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fde68a"/><stop offset="50%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#b45309"/>
                     </linearGradient>
-                    <linearGradient id="navBar" x1="0%" y1="100%" x2="0%" y2="0%">
-                        <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#34d399"/>
+                    <linearGradient id="luxEmerald" x1="0%" y1="100%" x2="0%" y2="0%">
+                        <stop offset="0%" stop-color="#047857"/><stop offset="100%" stop-color="#34d399"/>
                     </linearGradient>
                 </defs>
-                <circle cx="256" cy="256" r="244" fill="url(#navBg)" stroke="url(#navGold)" stroke-width="14"/>
-                <rect x="156" y="220" width="36" height="82" rx="8" fill="#38bdf8"/>
-                <rect x="208" y="182" width="36" height="120" rx="8" fill="url(#navBar)"/>
-                <rect x="260" y="142" width="36" height="160" rx="8" fill="#60a5fa"/>
-                <rect x="312" y="112" width="36" height="190" rx="8" fill="url(#navGold)"/>
-                <path d="M 122 288 Q 256 175 390 258" fill="none" stroke="url(#navGold)" stroke-width="14" stroke-linecap="round"/>
-                <text x="256" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="800" fill="#ffffff">SINODATA</text>
-                <text x="256" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fbbf24">ACADEMY</text>
+                <circle cx="256" cy="256" r="246" fill="url(#luxBg)" stroke="url(#luxGold)" stroke-width="12"/>
+                <circle cx="256" cy="256" r="226" fill="none" stroke="url(#luxGold)" stroke-opacity="0.55" stroke-width="3"/>
+                <polygon points="256,36 476,256 256,476 36,256" fill="none" stroke="#fbbf24" stroke-opacity="0.2" stroke-width="2.5"/>
+                <rect x="86" y="86" width="340" height="340" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="2.5"/>
+                <rect x="154" y="222" width="36" height="82" rx="8" fill="#38bdf8"/>
+                <rect x="206" y="182" width="36" height="122" rx="8" fill="url(#luxEmerald)"/>
+                <rect x="258" y="144" width="36" height="160" rx="8" fill="#60a5fa"/>
+                <rect x="310" y="108" width="36" height="196" rx="8" fill="url(#luxGold)"/>
+                <path d="M 118 286 Q 256 172 394 256" fill="none" stroke="url(#luxGold)" stroke-width="12" stroke-linecap="round"/>
+                <circle cx="394" cy="256" r="9" fill="#fde68a"/>
+                <polygon points="150,132 155,147 171,147 158,156 163,171 150,162 137,171 142,156 129,147 145,147" fill="#fde68a"/>
+                <text x="256" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="#ffffff">SINODATA</text>
+                <text x="256" y="398" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="6" fill="#fbbf24">ACADEMY</text>
             </svg>
             <div>
                 <span class="badge-flag">🇺🇿 14 Regions • 100% Free EdTech</span>
+                <h1>SinoData Academy <span class="ver">v3.0</span></h1>
+            </div>
+        </div>
+
+        <span class="badge-flag">🇺🇿 14 Regions • 100% Free EdTech</span>
                 <h1>SinoData Academy <span class="ver">v3.0</span></h1>
             </div>
         </div>

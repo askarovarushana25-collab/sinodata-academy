@@ -585,15 +585,20 @@
                 "@media print { body { background: #fff; } .cert { box-shadow: none; width: 100%; } }" +
                 "</style></head><body>" +
                 '<div class="cert">' +
-                '<svg viewBox="0 0 512 512" width="74" height="74" style="margin-bottom:8px;">' +
-                '<circle cx="256" cy="256" r="244" fill="#0f172a" stroke="#f59e0b" stroke-width="14"/>' +
-                '<rect x="156" y="220" width="36" height="82" rx="8" fill="#38bdf8"/>' +
-                '<rect x="208" y="182" width="36" height="120" rx="8" fill="#10b981"/>' +
-                '<rect x="260" y="142" width="36" height="160" rx="8" fill="#60a5fa"/>' +
-                '<rect x="312" y="112" width="36" height="190" rx="8" fill="#fbbf24"/>' +
-                '<path d="M 122 288 Q 256 175 390 258" fill="none" stroke="#fbbf24" stroke-width="14" stroke-linecap="round"/>' +
-                '<text x="256" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="800" fill="#ffffff">SINODATA</text>' +
-                '<text x="256" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fbbf24">ACADEMY</text>' +
+                '<svg viewBox="0 0 512 512" width="84" height="84" style="margin-bottom:8px;">' +
+                '<circle cx="256" cy="256" r="246" fill="#091124" stroke="#f59e0b" stroke-width="12"/>' +
+                '<circle cx="256" cy="256" r="226" fill="none" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="3"/>' +
+                '<polygon points="256,36 476,256 256,476 36,256" fill="none" stroke="#fbbf24" stroke-opacity="0.25" stroke-width="2.5"/>' +
+                '<rect x="86" y="86" width="340" height="340" fill="none" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="2.5"/>' +
+                '<rect x="154" y="222" width="36" height="82" rx="8" fill="#38bdf8"/>' +
+                '<rect x="206" y="182" width="36" height="122" rx="8" fill="#10b981"/>' +
+                '<rect x="258" y="144" width="36" height="160" rx="8" fill="#60a5fa"/>' +
+                '<rect x="310" y="108" width="36" height="196" rx="8" fill="#fbbf24"/>' +
+                '<path d="M 118 286 Q 256 172 394 256" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>' +
+                '<circle cx="394" cy="256" r="9" fill="#fde68a"/>' +
+                '<polygon points="150,132 155,147 171,147 158,156 163,171 150,162 137,171 142,156 129,147 145,147" fill="#fde68a"/>' +
+                '<text x="256" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="#ffffff">SINODATA</text>' +
+                '<text x="256" y="398" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="6" fill="#fbbf24">ACADEMY</text>' +
                 '</svg>' +
 
                 '<div class="org">🇺🇿 SINODATA ACADEMY • REPUBLIC OF UZBEKISTAN</div>' +
