@@ -607,11 +607,8 @@
                 '<div class="name">' + name.toUpperCase() + "</div>" +
                 '<div class="sub">has successfully completed coursework &amp; mastery assessments in</div>' +
                 '<div class="track">' + track + "</div>" +
-                '<div class="meta" style="align-items:flex-end;">' +
-                "<span><strong>Certificate ID:</strong> " + certId + "</span>" +
-                "<span><strong>Issued:</strong> " + issueDate + "</span>" +
                 '<span style="text-align:center;">' +
-                '<canvas id="sigCanvas" style="height:54px;display:block;margin:0 auto 2px;"></canvas>' +
+                '<canvas id="sigCanvas" style="height:88px;display:block;margin:0 auto 4px;"></canvas>' +
                 "<strong>Founder &amp; Author:</strong> Rushana Askarova" +
                 "</span>" +
                 "</div></div>" +
@@ -626,10 +623,14 @@
                 "ctx.drawImage(img, 0, 0);" +
                 "var d = ctx.getImageData(0, 0, c.width, c.height);" +
                 "var p = d.data;" +
-                "for (var i = 0; i < p.length; i += 4) {" +
+                "for (var y = 0; y < c.height; y++) {" +
+                "for (var x = 0; x < c.width; x++) {" +
+                "var i = (y * c.width + x) * 4;" +
                 "var lum = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];" +
-                "if (lum > 145) { p[i + 3] = 0; }" +
+                "var isEdge = x < c.width * 0.08 || x > c.width * 0.92 || y < c.height * 0.08 || y > c.height * 0.92;" +
+                "if (lum > 95 || isEdge) { p[i + 3] = 0; }" +
                 "else { p[i] = 30; p[i + 1] = 58; p[i + 2] = 138; p[i + 3] = 255; }" +
+                "}" +
                 "}" +
                 "ctx.putImageData(d, 0, 0);" +
                 "setTimeout(function() { window.print(); }, 250);" +
@@ -639,7 +640,6 @@
                 "};" +
                 "<\/script>" +
                 "</body></html>"
-
             );
             certWindow.document.close();
 
