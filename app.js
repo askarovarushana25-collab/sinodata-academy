@@ -611,16 +611,35 @@
                 "<span><strong>Certificate ID:</strong> " + certId + "</span>" +
                 "<span><strong>Issued:</strong> " + issueDate + "</span>" +
                 '<span style="text-align:center;">' +
-                '<img src="signature.png" alt="Rushana Askarova Signature" style="height:48px;display:block;margin:0 auto 2px;filter:contrast(2.4) brightness(1.25);mix-blend-mode:multiply;" />' +
+                '<canvas id="sigCanvas" style="height:54px;display:block;margin:0 auto 2px;"></canvas>' +
                 "<strong>Founder &amp; Author:</strong> Rushana Askarova" +
                 "</span>" +
                 "</div></div>" +
-
-                "<span><strong>Issued:</strong> " + issueDate + "</span>" +
-                "<span><strong>Founder &amp; Author:</strong> Rushana Askarova</span>" +
-                "</div></div>" +
-                "<script>window.onload = function() { window.print(); };<\/script>" +
+                "<script>" +
+                "window.onload = function() {" +
+                "var img = new Image();" +
+                "img.crossOrigin = 'anonymous';" +
+                "img.onload = function() {" +
+                "var c = document.getElementById('sigCanvas');" +
+                "c.width = img.width; c.height = img.height;" +
+                "var ctx = c.getContext('2d');" +
+                "ctx.drawImage(img, 0, 0);" +
+                "var d = ctx.getImageData(0, 0, c.width, c.height);" +
+                "var p = d.data;" +
+                "for (var i = 0; i < p.length; i += 4) {" +
+                "var lum = 0.299 * p[i] + 0.587 * p[i + 1] + 0.114 * p[i + 2];" +
+                "if (lum > 145) { p[i + 3] = 0; }" +
+                "else { p[i] = 30; p[i + 1] = 58; p[i + 2] = 138; p[i + 3] = 255; }" +
+                "}" +
+                "ctx.putImageData(d, 0, 0);" +
+                "setTimeout(function() { window.print(); }, 250);" +
+                "};" +
+                "img.onerror = function() { window.print(); };" +
+                "img.src = 'signature.png';" +
+                "};" +
+                "<\/script>" +
                 "</body></html>"
+
             );
             certWindow.document.close();
 
