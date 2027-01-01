@@ -605,5 +605,70 @@
             certStatus.textContent = "🎓 Certificate " + certId + " opened! Choose 'Save as PDF' in the print window.";
         });
     }
+    // 11. Mandatory Registration Gate & Merit-Based Certificate Lock
+    var gateModal = document.getElementById("authGateModal");
+    var gateForm = document.getElementById("gateRegisterForm");
+    var savedUser = null;
+    try {
+        savedUser = JSON.parse(window.localStorage.getItem("sda_registered_user") || "null");
+    } catch (e) {
+        savedUser = null;
+    }
+
+    function applyUserLockState(user) {
+        if (user && user.fullName) {
+            if (gateModal) gateModal.classList.add("hidden");
+            var certNameEl = document.getElementById("certFullName");
+            if (certNameEl) {
+                certNameEl.value = user.fullName;
+                certNameEl.readOnly = true;
+            }
+        } else if (gateModal) {
+            gateModal.classList.remove("hidden");
+        }
+    }
+
+    if (gateForm) {
+        gateForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var fullName = document.getElementById("gateName").value.trim();
+            var region = document.getElementById("gateRegion").value;
+            var track = document.getElementById("gateTrack").value;
+            if (!fullName || !region) return;
+
+            var userObj = { fullName: fullName, region: region, track: track, date: new Date().toISOString() };
+            try {
+                window.localStorage.setItem("sda_registered_user", JSON.stringify(userObj));
+            } catch (err) {}
+
+            if (GOOGLE_SCRIPT_URL) {
+                fetch(GOOGLE_SCRIPT_URL, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(userObj)
+                }).catch(function () {});
+            }
+
+            applyUserLockState(userObj);
+        });
+    }
+
+    // Require passing >= 1 Timed Mock Exam OR >= 3 Video Quizzes to issue certificate
+    var origCertBtn = document.getElementById("issueCertBtn");
+    if (origCertBtn) {
+        origCertBtn.addEventListener("click", function (e) {
+            var qualified = state.clearedMocks.length >= 1 || state.passedVideos.length >= 3;
+            if (!qualified) {
+                e.stopImmediatePropagation();
+                var certStatus = document.getElementById("certStatus");
+                certStatus.style.color = "#dc2626";
+                certStatus.textContent = "🔒 Locked: Pass at least 1 Timed Mock Exam (60%+) or 3 Video Mastery Quizzes first to unlock your verified certificate!";
+            }
+        }, true);
+    }
+
+    applyUserLockState(savedUser);
+
 
 })();

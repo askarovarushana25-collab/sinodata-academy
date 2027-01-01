@@ -12,6 +12,42 @@
 
 </head>
 <body>
+<!-- MANDATORY LEARNER REGISTRATION GATE -->
+<div id="authGateModal" class="modal">
+    <div class="modal-content" style="max-width:460px;">
+        <span class="badge-flag">🇺🇿 14 Regions • Free EdTech Platform</span>
+        <h3 style="margin:6px 0 8px;">Welcome to SinoData Academy v3.0</h3>
+        <p class="muted">Please register once to unlock all HSK 1–4 lessons, timed mock exams, English &amp; Data Analytics tracks, and merit-based certificates.</p>
+        <form id="gateRegisterForm">
+            <input type="text" id="gateName" placeholder="Full Name (Ism va familiyangiz) *" required />
+            <select id="gateRegion" required>
+                <option value="">Select Your Region (Hududingiz) *</option>
+                <option value="Toshkent shahri">Toshkent shahri</option>
+                <option value="Buxoro viloyati">Buxoro viloyati</option>
+                <option value="Qashqadaryo viloyati">Qashqadaryo viloyati</option>
+                <option value="Samarqand viloyati">Samarqand viloyati</option>
+                <option value="Farg'ona viloyati">Farg'ona viloyati</option>
+                <option value="Andijon viloyati">Andijon viloyati</option>
+                <option value="Namangan viloyati">Namangan viloyati</option>
+                <option value="Xorazm viloyati">Xorazm viloyati</option>
+                <option value="Navoiy viloyati">Navoiy viloyati</option>
+                <option value="Jizzax viloyati">Jizzax viloyati</option>
+                <option value="Sirdaryo viloyati">Sirdaryo viloyati</option>
+                <option value="Surxondaryo viloyati">Surxondaryo viloyati</option>
+                <option value="Toshkent viloyati">Toshkent viloyati</option>
+                <option value="Qoraqalpog'iston Respublikasi">Qoraqalpog'iston Respublikasi</option>
+            </select>
+            <select id="gateTrack" required>
+                <option value="HSK 1-4 Mandarin + Data">HSK 1–4 Mandarin + Data Analytics</option>
+                <option value="English for Scholarships & Tech">English for Scholarships &amp; Tech</option>
+                <option value="Applied Data Analytics">Applied Data Analytics (Excel/SQL/Python)</option>
+                <option value="Semester 2 Economics & Econometrics">Semester 2 Economics &amp; Econometrics</option>
+            </select>
+            <button type="submit" class="btn-primary">Unlock Free Classroom →</button>
+        </form>
+    </div>
+</div>
+
 <header class="topbar">
     <div class="container topbar-inner">
         <div class="brand">
