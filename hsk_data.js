@@ -759,8 +759,10 @@ window.HSK_DICTIONARY = {
         { hanzi: "麻烦", pinyin: "má fan", en: "troublesome / trouble", uz: "tashvish / ovoragarchilik", ru: "хлопоты / беспокоить" },
         { hanzi: "马虎", pinyin: "mǎ hu", en: "careless / sloppy", uz: "e’tiborsiz / pala-partish", ru: "небрежный / невнимательный" },
         { hanzi: "满", pinyin: "mǎn", en: "full", uz: "to‘la", ru: "полный" },
-        { hanzi: "毛", pinyin: "máo", en: "hair / fur / jiao (money)", uz: "jun / tuk", ru: "шерсть / волос" }
+        { hanzi: "毛", pinyin: "máo", en: "hair / fur / jiao (money)", uz: "jun / tuk", ru: "шерсть / волос" },
 
+        { hanzi: "顾客", pinyin: "gù kè", en: "customer / client", uz: "mijoz / xaridor", ru: "клиент / покупатель" }
     ]
 };
+
 

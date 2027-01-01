@@ -150,7 +150,15 @@
     function openVideoModal(item) {
         state.activeVideo = item;
         document.getElementById("modalVideoTitle").textContent = item.title;
-        document.getElementById("modalIframe").src = "https://youtube.com" + item.youtubeId;
+        var frameWrap = document.querySelector(".video-frame-wrap");
+        if (item.youtubeId && item.youtubeId !== "dQw4w9WgXcQ") {
+            frameWrap.style.display = "block";
+            document.getElementById("modalIframe").src = "https://youtube.com" + item.youtubeId;
+        } else {
+            frameWrap.style.display = "none";
+            document.getElementById("modalIframe").src = "";
+        }
+
         document.getElementById("modalSubUz").textContent = item.subUz;
         document.getElementById("modalSubRu").textContent = item.subRu;
 
