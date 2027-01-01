@@ -546,7 +546,7 @@
         });
     }
 
-    // 10. Verified PDF Certificate Generator
+    // 10. Verified PDF Certificate Generator (Zero External Dependencies)
     var issueCertBtn = document.getElementById("issueCertBtn");
     if (issueCertBtn) {
         issueCertBtn.addEventListener("click", function () {
@@ -560,57 +560,50 @@
                 return;
             }
 
-            if (!window.jspdf || !window.jspdf.jsPDF) {
+            var certId = "SDA-2027-" + Math.floor(100000 + Math.random() * 900000);
+            var issueDate = new Date().toLocaleDateString();
+
+            var certWindow = window.open("", "_blank", "width=1050,height=740");
+            if (!certWindow) {
                 certStatus.style.color = "#dc2626";
-                certStatus.textContent = "PDF engine is still loading — please wait 2 seconds and click again.";
+                certStatus.textContent = "Please allow pop-ups in your browser to view & save your PDF certificate.";
                 return;
             }
 
-            var certId = "SDA-2027-" + Math.floor(100000 + Math.random() * 900000);
-            var jsPDF = window.jspdf.jsPDF;
-            var doc = new jsPDF({ orientation: "landscape" });
+            certWindow.document.write(
+                "<!DOCTYPE html><html><head><title>" + name + " - SinoData Certificate</title>" +
+                "<style>" +
+                "@page { size: landscape; margin: 12mm; }" +
+                "body { font-family: Georgia, serif; background: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }" +
+                ".cert { width: 920px; background: #fff; border: 10px double #1d4ed8; padding: 48px 56px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }" +
+                ".org { font-family: sans-serif; font-size: 14px; font-weight: 800; letter-spacing: 2px; color: #1d4ed8; margin-bottom: 12px; }" +
+                "h1 { font-size: 38px; color: #0f172a; margin: 10px 0 18px; letter-spacing: 1px; }" +
+                ".sub { font-size: 16px; color: #475569; margin: 8px 0; }" +
+                ".name { font-size: 36px; font-weight: 800; color: #1d4ed8; border-bottom: 2px solid #cbd5e1; display: inline-block; padding: 6px 32px; margin: 14px 0 18px; }" +
+                ".track { font-family: sans-serif; font-size: 20px; font-weight: 700; color: #0f172a; margin: 10px 0 28px; }" +
+                ".meta { font-family: sans-serif; font-size: 13px; color: #475569; display: flex; justify-content: space-between; border-top: 1px solid #e2e8f0; padding-top: 18px; margin-top: 24px; }" +
+                "@media print { body { background: #fff; } .cert { box-shadow: none; width: 100%; } }" +
+                "</style></head><body>" +
+                '<div class="cert">' +
+                '<div class="org">🇺🇿 SINODATA ACADEMY • REPUBLIC OF UZBEKISTAN</div>' +
+                "<h1>CERTIFICATE OF ACHIEVEMENT</h1>" +
+                '<div class="sub">This officially certifies that</div>' +
+                '<div class="name">' + name.toUpperCase() + "</div>" +
+                '<div class="sub">has successfully completed coursework &amp; mastery assessments in</div>' +
+                '<div class="track">' + track + "</div>" +
+                '<div class="meta">' +
+                "<span><strong>Certificate ID:</strong> " + certId + "</span>" +
+                "<span><strong>Issued:</strong> " + issueDate + "</span>" +
+                "<span><strong>Founder &amp; Author:</strong> Rushana Askarova</span>" +
+                "</div></div>" +
+                "<script>window.onload = function() { window.print(); };<\/script>" +
+                "</body></html>"
+            );
+            certWindow.document.close();
 
-            doc.setDrawColor(29, 78, 216);
-            doc.setLineWidth(3);
-            doc.rect(10, 10, 277, 190);
-
-            doc.setFontSize(14);
-            doc.setTextColor(29, 78, 216);
-            doc.text("SINODATA ACADEMY • REPUBLIC OF UZBEKISTAN", 148.5, 34, { align: "center" });
-
-            doc.setFontSize(28);
-            doc.setTextColor(15, 23, 42);
-            doc.text("CERTIFICATE OF ACHIEVEMENT", 148.5, 56, { align: "center" });
-
-            doc.setFontSize(13);
-            doc.setTextColor(71, 85, 105);
-            doc.text("This officially certifies that", 148.5, 76, { align: "center" });
-
-            doc.setFontSize(24);
-            doc.setTextColor(29, 78, 216);
-            doc.text(name.toUpperCase(), 148.5, 94, { align: "center" });
-
-            doc.setFontSize(13);
-            doc.setTextColor(15, 23, 42);
-            doc.text("has successfully completed coursework & mastery assessments in:", 148.5, 112, { align: "center" });
-
-            doc.setFontSize(16);
-            doc.text(track, 148.5, 125, { align: "center" });
-
-            doc.setFontSize(11);
-            doc.setTextColor(71, 85, 105);
-            doc.text("Certificate ID: " + certId + "  |  Issued: " + new Date().toLocaleDateString(), 148.5, 148, { align: "center" });
-            doc.text("Founder & Author: Rushana Askarova (Askarova Rushana Ramshit qizi)", 148.5, 168, { align: "center" });
-
-            doc.save(name.replace(/\s+/g, "_") + "_SinoData_Certificate.pdf");
             certStatus.style.color = "#059669";
-            certStatus.textContent = "🎓 Certificate " + certId + " downloaded cleanly!";
+            certStatus.textContent = "🎓 Certificate " + certId + " opened! Choose 'Save as PDF' in the print window.";
         });
     }
 
-    // Initialize All Modules
-    updateDashboard();
-    renderVideos();
-    renderDictionary();
-    renderEnglishSector();
 })();
