@@ -607,12 +607,15 @@
                 '<div class="name">' + name.toUpperCase() + "</div>" +
                 '<div class="sub">has successfully completed coursework &amp; mastery assessments in</div>' +
                 '<div class="track">' + track + "</div>" +
-                '<span style="text-align:center;">' +
-                '<canvas id="sigCanvas" style="height:88px;display:block;margin:0 auto 4px;"></canvas>' +
+                '<div class="meta" style="width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;">' +
+                '<span style="text-align:left;"><strong>Certificate ID:</strong> ' + certId + "</span>" +
+                '<span style="text-align:center;"><strong>Issued:</strong> ' + issueDate + "</span>" +
+                '<span style="text-align:right;">' +
+                '<canvas id="sigCanvas" style="height:82px;display:block;margin:0 0 2px auto;"></canvas>' +
                 "<strong>Founder &amp; Author:</strong> Rushana Askarova" +
                 "</span>" +
                 "</div></div>" +
-                "<script>" +
+
                 "window.onload = function() {" +
                 "var img = new Image();" +
                 "img.crossOrigin = 'anonymous';" +
