@@ -615,7 +615,7 @@
                 "<strong>Founder &amp; Author:</strong> Rushana Askarova" +
                 "</span>" +
                 "</div></div>" +
-
+                "<script>" +
                 "window.onload = function() {" +
                 "var img = new Image();" +
                 "img.crossOrigin = 'anonymous';" +
@@ -643,6 +643,7 @@
                 "};" +
                 "<\/script>" +
                 "</body></html>"
+
             );
             certWindow.document.close();
 
